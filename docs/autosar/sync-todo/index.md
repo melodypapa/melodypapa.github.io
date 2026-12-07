@@ -3,6 +3,7 @@
 > Regrouped 2026-11-11 into the two-group model (matching [`../TODO.md`](../TODO.md)'s `## Unfinished（未完成）` / `## Finished（已完成）`): all former per-batch `Group-<section>.md` files (19 batches, 267 rows) were consolidated —
 > done rows into [Group-finished.md](Group-finished.md) (condensed records: article · spec · date · commits · PRs; full row blocks remain in the git history of the deleted files), open rows into [Group-unfinished.md](Group-unfinished.md) (verbatim, with 6-step checklists).
 > Base: R23-11 (`~/Workspace/autosar_standard/markdown/` — `Classic_Platform/` for CP, `Foundation/` for FO).
+> Site layout: articles live under `<platform>/<Rxx>/...` (release-partitioned since 2026-12-08, e.g. `cp/R23-11/io/adc_driver/`, `foundation/R23-11/protocols/rs_data_distribution_service/`); a new release gets its own batch section here and its own subtree under the platform.
 > **Resume = the first row still `[ ]` in [Group-unfinished.md](Group-unfinished.md)**; format and tick rules: `references/todo-format.md` (autosar-translate skill).
 > The status ledger (what each article currently IS) is [`../TODO.md`](../TODO.md); this directory is the execution queue (what to do next).
 
