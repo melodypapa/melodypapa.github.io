@@ -190,7 +190,7 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
   - [x] Step 6 — TODO.md row + commit (9f9ccbce)
 
-- [ ] data_distribution_service_transformer (AUTOSAR_CP_SWS_DataDistributionServiceTransformer · Communication · R25-11 markdown · ❌ new article · 🧱 Type A)
+- [x] data_distribution_service_transformer (AUTOSAR_CP_SWS_DataDistributionServiceTransformer · Communication · R25-11 markdown · ❌ new article · 🧱 Type A)
   - Note: Data Distribution Service Transformer（数据分发服务转换器）; target `cp/R25-11/communication/data_distribution_service_transformer/`
   - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_DataDistributionServiceTransformer.md` — 1,297 lines
   - Note: Step 1 plan — Type A module skeleton; confirm whether the source has an API chapter (if not, §7 states 不适用 in one sentence)
@@ -201,6 +201,6 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 432 targets OK; check_heading_lang OK; fences 14 even; 0 h1-in-body; R25-11 API listing up to date)
   - [x] Step 4 — Phase B coverage map + fidelity (ch.1–9 + §10 + appendix B; 41 spec items; 4 figures; 4 tables + 12 class tables; source ch.6/A intentionally omitted)
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
+  - [x] Step 6 — TODO.md row + commit (37996b35)
 
