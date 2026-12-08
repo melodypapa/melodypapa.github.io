@@ -205,7 +205,7 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
   - [x] Step 6 — TODO.md row + commit (37996b35)
 
-- [ ] rs_data_distribution_service (AUTOSAR_FO_RS_DataDistributionService · Protocols · R25-11 markdown · ❌ new release page · 📖 skeleton-exempt)
+- [x] rs_data_distribution_service (AUTOSAR_FO_RS_DataDistributionService · Protocols · R25-11 markdown · ❌ new release page · 📖 skeleton-exempt)
   - Note: Requirements on Data Distribution Service（数据分发服务需求）; target `foundation/R25-11/protocols/rs_data_distribution_service/`
   - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_RS_DataDistributionService.md` — 766 lines
   - Note: Step 1 plan — mirror source ch.1–5; add 4.1.2 SOA / 4.1.3 Dynamic Discovery / 4.2.7 SOA (4 items) / 4.2.8 Dynamic Discovery (4 items); 4.3 None → omit; item IDs dropped, requirement titles only; appendix B → `## A.` with R25-11 / R24-11 / R23-11 / R22-11 history (titles only, 8/14/14/14); placeholder §2.2.1 / §2.2.2 / §3.2 / §4.3 / appendix A omitted; references renumbered to the R25-11 registry (12 entries, XTypes [6]→[10], Security [7]→[11], E2E [8]→[12], Glossary [5]→[6]).
@@ -214,6 +214,7 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 433 targets OK; check_heading_lang OK; 0 h1-in-body; 0 `\<`)
   - [x] Step 4 — Phase B coverage map + fidelity (ch.1–5 + appendix A; 22 requirements in 8 groups; 12 references; figure 4.1)
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-09: user confirmed "确认并继续 CP")
+  - [x] Step 6 — TODO.md row + commit (7fdcf376)
+  - Note: glossary decision open — `EDP` already exists as J1939 "扩展数据页"; the RS article's EDP (Endpoint Discovery Protocol) was NOT added as a second definition (rule: substantively different definition is a user decision).
 
