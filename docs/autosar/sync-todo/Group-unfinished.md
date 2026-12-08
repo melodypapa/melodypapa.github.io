@@ -161,6 +161,7 @@ Base: R25-11 (`~/Workspace/autosar_standard/markdown/Foundation/Releases/R25-11/
 (Resume = the first row still `[ ]`; all `[x]` = batch complete)
 Steps: ① source resolution + gap analysis · ② in-place translation/completion · ③ Phase A mechanical checks · ④ Phase B evidence · ⑤ user confirmation gate · ⑥ TODO.md row + commit
 > Scope (user request 2026-12-08): the three DDS documents that first appear in R25-11 — the two Foundation PRS (DDS Communication Protocol, DDS Service Discovery Protocol) and the CP SWS DDS Transformer. The existing R23-11 DDS articles (`cp/R23-11/communication/data_distribution/`, `foundation/R23-11/protocols/rs_data_distribution_service/`) are NOT synced in this batch.
+> Scope extension (user request 2026-12-09): sync the remaining R25-11 DDS documents into new release pages — Foundation RS DDS first, then the CP SWS DDS (both versions of existing R23-11 articles).
 > Layout: release-partitioned tree (2026-12-08) — Foundation PRS under `foundation/R25-11/protocols/<slug>/`, CP SWS under `cp/R25-11/communication/<slug>/`; front-matter `release: R25-11`. The first article creates the R25-11 nav groups and landing pages.
 > Article shape: the two PRS documents are skeleton-exempt (STANDARD.md §7) — mirror the source numbering, drop the requirements-tracing table, item IDs dropped and titles translated (Foundation decision 2026-11-03), placeholder-only sections omitted. The CP SWS Transformer follows the Type A module skeleton.
 > Confirmation: per-article gate (user decision 2026-12-08); one PR for the batch.
@@ -203,4 +204,16 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 4 — Phase B coverage map + fidelity (ch.1–9 + §10 + appendix B; 41 spec items; 4 figures; 4 tables + 12 class tables; source ch.6/A intentionally omitted)
   - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
   - [x] Step 6 — TODO.md row + commit (37996b35)
+
+- [ ] rs_data_distribution_service (AUTOSAR_FO_RS_DataDistributionService · Protocols · R25-11 markdown · ❌ new release page · 📖 skeleton-exempt)
+  - Note: Requirements on Data Distribution Service（数据分发服务需求）; target `foundation/R25-11/protocols/rs_data_distribution_service/`
+  - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_RS_DataDistributionService.md` — 766 lines
+  - Note: Step 1 plan — mirror source ch.1–5; add 4.1.2 SOA / 4.1.3 Dynamic Discovery / 4.2.7 SOA (4 items) / 4.2.8 Dynamic Discovery (4 items); 4.3 None → omit; item IDs dropped, requirement titles only; appendix B → `## A.` with R25-11 / R24-11 / R23-11 / R22-11 history (titles only, 8/14/14/14); placeholder §2.2.1 / §2.2.2 / §3.2 / §4.3 / appendix A omitted; references renumbered to the R25-11 registry (12 entries, XTypes [6]→[10], Security [7]→[11], E2E [8]→[12], Glossary [5]→[6]).
+  - Note: related site content: `foundation/R23-11/protocols/rs_data_distribution_service/` (predecessor), `foundation/R25-11/protocols/prs_dds_service_discovery_protocol/` ([5])
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 433 targets OK; check_heading_lang OK; 0 h1-in-body; 0 `\<`)
+  - [x] Step 4 — Phase B coverage map + fidelity (ch.1–5 + appendix A; 22 requirements in 8 groups; 12 references; figure 4.1)
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
 

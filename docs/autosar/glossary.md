@@ -2173,6 +2173,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
 {: .glossary-source}
 
+**DDS-RPC**
+> 基于数据分发服务的远程过程调用（**RPC over DDS**）。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
 **DDS PDU** / **非 DDS PDU**
 > 包含/不包含 **DDS** 数据的 **PDU**（例如：列出或未列在 **DdsAppDataTxPduCollection**、**DdsAppDataRxPduCollection**、**DdsDomainParticipantUnicastRtpsPduCollection** 或 **DdsDomainParticipantMulticastRtpsPduCollection** 容器中的 **PDU**）。
 >
@@ -6493,6 +6499,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## P
 
+**PDP**
+> 参与者发现协议（**Participant Discovery Protocol**），**RTPS** 发现协议中规定参与者如何在网络中相互发现的协议。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
 **P-Code**
 > 动力总成代码（**Power train code**）
 >
@@ -7723,6 +7735,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 {: .glossary-source}
 
 ## S
+
+**SEDP**
+> 简单端点发现协议（**Simple Endpoints Discovery Protocol**），**DDS** 动态发现过程中用于交换端点（**DataWriter**/**DataReader**）信息的协议。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+**SPDP**
+> 简单参与者发现协议（**Simple Participant Discovery Protocol**），通用参与者发现协议（**PDP**）的唯一标准实现。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
 
 **S/R**
 > 发送方/接收方（**Sender/Receiver**）
@@ -10341,3 +10365,28 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[AUTOSAR CAN NM（CAN网络管理）](cp/R23-11/communication/can_network_management/index.md)（AUTOSAR_CP_SWS_CANNetworkManagement）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）
 {: .glossary-source}
+
+## 服
+
+**服务实例**（**Service Instance**）
+> 实现服务接口（**Service Interface**）的功能实体。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+## 触
+
+**触发器**（**Trigger**）
+> 服务提供方向订阅服务消费方发送的单向通知。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+## 字
+
+**字段**（**Field**）
+> 服务提供方上的类型化数据元素，服务消费方可显式读取、修改或订阅。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
