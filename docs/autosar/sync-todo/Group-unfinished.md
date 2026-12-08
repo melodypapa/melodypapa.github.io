@@ -151,3 +151,56 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 5 — User confirmation gate (2026-11-08: user pre-approved continuation 'confirmed and continue until all article is translated'; final evidence presented at PR)
   - [x] Step 6 — TODO.md row + commit/PR (2026-11-08: issue #319 · PR #320 open against master; worktree ~/Workspace/melodypapa-gst, branch feature/foundation-exp-gst)
 
+---
+
+## DDS documents — R25-11 (new-article batch, 3)
+
+# Sync todo: DDS R25-11 — the three DDS documents that first appear in R25-11
+
+Base: R25-11 (`~/Workspace/autosar_standard/markdown/Foundation/Releases/R25-11/Protocols/` for the two PRS, `Classic_Platform/Releases/R25-11/Communication/` for the CP SWS) · Generated: 2026-12-08 · Queue order = row order
+(Resume = the first row still `[ ]`; all `[x]` = batch complete)
+Steps: ① source resolution + gap analysis · ② in-place translation/completion · ③ Phase A mechanical checks · ④ Phase B evidence · ⑤ user confirmation gate · ⑥ TODO.md row + commit
+> Scope (user request 2026-12-08): the three DDS documents that first appear in R25-11 — the two Foundation PRS (DDS Communication Protocol, DDS Service Discovery Protocol) and the CP SWS DDS Transformer. The existing R23-11 DDS articles (`cp/R23-11/communication/data_distribution/`, `foundation/R23-11/protocols/rs_data_distribution_service/`) are NOT synced in this batch.
+> Layout: release-partitioned tree (2026-12-08) — Foundation PRS under `foundation/R25-11/protocols/<slug>/`, CP SWS under `cp/R25-11/communication/<slug>/`; front-matter `release: R25-11`. The first article creates the R25-11 nav groups and landing pages.
+> Article shape: the two PRS documents are skeleton-exempt (STANDARD.md §7) — mirror the source numbering, drop the requirements-tracing table, item IDs dropped and titles translated (Foundation decision 2026-11-03), placeholder-only sections omitted. The CP SWS Transformer follows the Type A module skeleton.
+> Confirmation: per-article gate (user decision 2026-12-08); one PR for the batch.
+
+- [x] prs_dds_service_discovery_protocol (AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note (2026-12-08, done): article `foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md`; commit 19388636. Coverage: ch.1–7 + appendix A; §4.1 tracing table dropped with ch.4 intro kept; 14 requirement items as numbered sub-headings with IDs dropped; appendix B → `## A.` (R24-11 14 added). Placeholder-only 1.2.2/1.3.3/3.2/6.4/ch.8/appendix A omitted.
+  - Note: DDS Service Discovery Protocol（DDS 服务发现协议）; target `foundation/R25-11/protocols/prs_dds_service_discovery_protocol/`
+  - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol.md` — 680 lines
+  - Note: Step 1 plan — mirror source ch.1–8; drop §4.1 traceability (pure ID table) but keep the ch.4 intro paragraph; omit placeholder-only 1.2.2 / 3.2 / 6.4 / 8 / appendix A; appendix B → `## A. AUTOSAR 可追溯项变更历史`
+  - Note: related site content: `foundation/R23-11/protocols/rs_data_distribution_service/` (RS, R23-11) and `cp/R23-11/communication/data_distribution/` (CP SWS DDS, R23-11) — cross-link candidates, report-only
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [x] Step 5 — User confirmation gate
+  - [x] Step 6 — TODO.md row + commit (19388636)
+
+- [x] prs_dds_communication_protocol (AUTOSAR_FO_PRS_DDSCommunicationProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note (2026-12-08, translated — awaiting gate): article `foundation/R25-11/protocols/prs_dds_communication_protocol/index.md`; coverage ch.1–7 + appendix A; §4.1 tracing table dropped with ch.4 intro kept; protocol items 00100–00604 as numbered sub-headings with IDs dropped (6.11 item 00500 has no source sub-number → unnumbered heading; source 6.11.1–6.11.7 kept); 11 IDL listings reconstructed verbatim; placeholder-only 1.2.2/1.3.3/3.2/6.4/ch.8/appendix A omitted; appendix B → `## A.` (R24-11 76 added). Two source defects handled: 6.9.14 DataWriter cross-ref corrected with footnote; 6.9.10/6.10.16 footnotes renumbered 1–4. 表7.1 PDF hyphenation restored; 47 chapter cross-refs linked (idempotent, all anchors resolve).
+  - Note: DDS Communication Protocol（DDS 通信协议）; target `foundation/R25-11/protocols/prs_dds_communication_protocol/`
+  - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_PRS_DDSCommunicationProtocol.md` — 2,082 lines; same PRS conventions as the Service Discovery row
+  - Note: related site content: same DDS cross-link candidates; IDL listings stay verbatim in code fences; cross-document `[FO_PRS_DDSSD_*]` references retained as identifiers
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 425 targets OK; check_heading_lang OK; fences 34 even; 0 h1-in-body)
+  - [x] Step 4 — Phase B coverage map + fidelity (ch.1–7 + appendix A; 65 protocol items; 4 tables; 11 IDL listings; 2 source-defect notes)
+  - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
+  - [x] Step 6 — TODO.md row + commit (9f9ccbce)
+
+- [x] data_distribution_service_transformer (AUTOSAR_CP_SWS_DataDistributionServiceTransformer · Communication · R25-11 markdown · ❌ new article · 🧱 Type A)
+  - Note: Data Distribution Service Transformer（数据分发服务转换器）; target `cp/R25-11/communication/data_distribution_service_transformer/`
+  - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_DataDistributionServiceTransformer.md` — 1,297 lines
+  - Note: Step 1 plan — Type A module skeleton; confirm whether the source has an API chapter (if not, §7 states 不适用 in one sentence)
+  - Note: related site content: `cp/R23-11/communication/data_distribution/` (CP SWS DDS, R23-11) — cross-link candidate, report-only
+  - Note (2026-12-08, translated — awaiting gate): article `cp/R25-11/communication/data_distribution_service_transformer/index.md`; Type A skeleton 1–7 + content continuation §8 时序图（无）、§9 配置规范（无模块配置）、§10 引用的元类（12 类，源 C.x 类表合并跨页拆分）；源 ch.6 追溯表与附录 A 按骨架省略，故 7.x→6.x、8.x→7.x；需求项 41 条以粗体标题 + 段落呈现（ID/上游需求/⌈⌋ 省略）；4 幅内容插图 Figure7-1..7-4 已提取；B.1.1 四列断行表还原为 41 项 ID 列表（表尾截断的 00751/91002 依正文补全），B.1.4 约束 4 项。
+  - Note: tooling — 新增 `cp/R25-11/api/`（gen_api_list.py --release R25-11）；脚本相关内容链接改为随 RELEASE 生成（R23-11 输出不变）。
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 432 targets OK; check_heading_lang OK; fences 14 even; 0 h1-in-body; R25-11 API listing up to date)
+  - [x] Step 4 — Phase B coverage map + fidelity (ch.1–9 + §10 + appendix B; 41 spec items; 4 figures; 4 tables + 12 class tables; source ch.6/A intentionally omitted)
+  - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
+  - [x] Step 6 — TODO.md row + commit (37996b35)
+

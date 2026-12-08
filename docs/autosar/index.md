@@ -2,7 +2,7 @@
 title: "AUTOSAR"
 ---
 
-**AUTOSAR**（AUTomotive Open System ARchitecture）标准 R23-11 的中文翻译笔记，按标准所属的平台分为两部分：**Classic Platform**（**CP**，经典平台）收录各基础软件模块（**BSW**）的软件规范（**SWS**）、说明文档（**EXP**）与模板规范（**TPS**）的翻译；**Foundation**（基础标准）收录 **Classic Platform** 与 **Adaptive Platform** 共用的跨平台规范——需求规范（**RS**）、协议规范（**PRS**）、模板规范（**TPS**）与技术报告（**TR**）。两部分共用同一份[术语表](glossary.md)。
+**AUTOSAR**（AUTomotive Open System ARchitecture）标准的中文翻译笔记，按发布版本（**Release**）组织，每个版本再按标准所属的平台分为两部分：**Classic Platform**（**CP**，经典平台）收录各基础软件模块（**BSW**）的软件规范（**SWS**）、说明文档（**EXP**）与模板规范（**TPS**）的翻译；**Foundation**（基础标准）收录 **Classic Platform** 与 **Adaptive Platform** 共用的跨平台规范——需求规范（**RS**）、协议规范（**PRS**）、模板规范（**TPS**）与技术报告（**TR**）。两部分共用同一份[术语表](glossary.md)。
 
 ## 文章
 
@@ -12,5 +12,5 @@ title: "AUTOSAR"
 ## 相关内容
 
 * [AUTOSAR 术语表](glossary.md)
-* [AUTOSAR API 清单](cp/api/index.md)
+* [AUTOSAR API 清单](cp/R23-11/api/index.md)
 * [首页](../index.md)
