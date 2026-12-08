@@ -179,13 +179,14 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 6 — TODO.md row + commit (19388636)
 
 - [ ] prs_dds_communication_protocol (AUTOSAR_FO_PRS_DDSCommunicationProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note (2026-12-08, translated — awaiting gate): article `foundation/R25-11/protocols/prs_dds_communication_protocol/index.md`; coverage ch.1–7 + appendix A; §4.1 tracing table dropped with ch.4 intro kept; protocol items 00100–00604 as numbered sub-headings with IDs dropped (6.11 item 00500 has no source sub-number → unnumbered heading; source 6.11.1–6.11.7 kept); 11 IDL listings reconstructed verbatim; placeholder-only 1.2.2/1.3.3/3.2/6.4/ch.8/appendix A omitted; appendix B → `## A.` (R24-11 76 added). Two source defects handled: 6.9.14 DataWriter cross-ref corrected with footnote; 6.9.10/6.10.16 footnotes renumbered 1–4. 表7.1 PDF hyphenation restored; 47 chapter cross-refs linked (idempotent, all anchors resolve).
   - Note: DDS Communication Protocol（DDS 通信协议）; target `foundation/R25-11/protocols/prs_dds_communication_protocol/`
   - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_PRS_DDSCommunicationProtocol.md` — 2,082 lines; same PRS conventions as the Service Discovery row
-  - Note: related site content: same DDS cross-link candidates; IDL listings stay verbatim in code fences
-  - [ ] Step 1 — Source resolution + gap analysis
-  - [ ] Step 2 — In-place translation/completion
-  - [ ] Step 3 — Phase A mechanical checks
-  - [ ] Step 4 — Phase B coverage map + fidelity
+  - Note: related site content: same DDS cross-link candidates; IDL listings stay verbatim in code fences; cross-document `[FO_PRS_DDSSD_*]` references retained as identifiers
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 425 targets OK; check_heading_lang OK; fences 34 even; 0 h1-in-body)
+  - [x] Step 4 — Phase B coverage map + fidelity (ch.1–7 + appendix A; 65 protocol items; 4 tables; 11 IDL listings; 2 source-defect notes)
   - [ ] Step 5 — User confirmation gate
   - [ ] Step 6 — TODO.md row + commit
 

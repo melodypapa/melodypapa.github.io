@@ -2122,13 +2122,13 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **DataReader**
 > 为应用提供以下功能：(1) 声明其希望接收的数据（即建立订阅）；(2) 访问所附加的 **Subscriber** 接收到的数据。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **DataWriter**
 > 为应用提供设置给定 **Topic** 下要发布的数据值的功能。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **DCC**
@@ -2170,7 +2170,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **DDSI**
 > 数据分发服务互操作性（**Data Distribution Service Interoperability**）
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **DE**
@@ -2479,7 +2479,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **DomainParticipant**
 > 表示应用在某个通信平面上的参与，该通信平面将运行在同一组物理计算机上的应用彼此隔离。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **DoS**
@@ -2897,7 +2897,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Entity**
 > 所有其他 DDS 实体的基类。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **Entry Point**
@@ -6353,7 +6353,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **OMG**
 > 对象管理组（**Object Management Group**）
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **on-entry ExecutableEntity**
@@ -7180,7 +7180,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Publisher**
 > 提供发布内容的实际分发。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **Pure Local Time Base**
@@ -7194,13 +7194,13 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **QoS**
 > 服务质量（**Quality of Service**）
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **QoS Profile**
 > 适用于一个或多个 DDS 实体的 **QoS** 策略值的分组。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **QSEv**
@@ -7649,7 +7649,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **RTPS**
 > 实时发布-订阅（**Real-Time Publish-Subscribe**）
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **Runnable**
@@ -8743,7 +8743,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Subscriber**
 > 提供对由其订阅所产生的数据的实际接收。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **Subset**
@@ -9339,7 +9339,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Topic**
 > 表示要发布和订阅的数据的最基本描述。
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **TP**
@@ -10198,7 +10198,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **XTYPES**
 > 可扩展类型（**eXtensible Types**）
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
 {: .glossary-source}
 
 **Xxx_**

@@ -968,6 +968,7 @@ nav:
         - 协议:
           - autosar/foundation/R25-11/protocols/index.md
           - "DDS-SD": autosar/foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md
+          - "DDS-Comm": autosar/foundation/R25-11/protocols/prs_dds_communication_protocol/index.md
   - EB Tresos:
     - eb_tresos/index.md
     - Guided Configuration: eb_tresos/guided_configuration/index.md

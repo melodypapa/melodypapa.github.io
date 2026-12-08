@@ -11,6 +11,7 @@ title: "R25-11"
 ## 文章
 
 * [DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](protocols/prs_dds_service_discovery_protocol/index.md)
+* [DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](protocols/prs_dds_communication_protocol/index.md)
 
 ## 相关内容
 
