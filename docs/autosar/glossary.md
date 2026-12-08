@@ -2119,6 +2119,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[TR Glossary（AUTOSAR 术语表）](foundation/R23-11/general/tr_glossary/index.md)（AUTOSAR_FO_TR_Glossary）
 {: .glossary-source}
 
+**DataReader**
+> 为应用提供以下功能：(1) 声明其希望接收的数据（即建立订阅）；(2) 访问所附加的 **Subscriber** 接收到的数据。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
+**DataWriter**
+> 为应用提供设置给定 **Topic** 下要发布的数据值的功能。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
 **DCC**
 > 分布式拥塞控制（**Decentralized Congestion Control**）。
 >
@@ -2153,6 +2165,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 包含/不包含 **DDS** 数据的 **PDU**（例如：列出或未列在 **DdsAppDataTxPduCollection**、**DdsAppDataRxPduCollection**、**DdsDomainParticipantUnicastRtpsPduCollection** 或 **DdsDomainParticipantMulticastRtpsPduCollection** 容器中的 **PDU**）。
 >
 > 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R23-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
+{: .glossary-source}
+
+**DDSI**
+> 数据分发服务互操作性（**Data Distribution Service Interoperability**）
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
 {: .glossary-source}
 
 **DE**
@@ -2456,6 +2474,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 基于 IP 的诊断（**Diagnostics over IP**）。
 >
 > 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
+{: .glossary-source}
+
+**DomainParticipant**
+> 表示应用在某个通信平面上的参与，该通信平面将运行在同一组物理计算机上的应用彼此隔离。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
 {: .glossary-source}
 
 **DoS**
@@ -2868,6 +2892,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > **注意：** 实体认证意味着证明存在性和操作就绪性。
 >
 > 来源：[AUTOSAR SecOC (Secure Onboard Communication)](cp/R23-11/communication/sec_oc/index.md)（AUTOSAR_CP_SWS_SecOc）
+{: .glossary-source}
+
+**Entity**
+> 所有其他 DDS 实体的基类。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
 {: .glossary-source}
 
 **Entry Point**
@@ -6320,6 +6350,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR Key Manager（密钥管理器）](cp/R23-11/crypto/key_manager/index.md)（SWS_KeyManager）
 {: .glossary-source}
 
+**OMG**
+> 对象管理组（**Object Management Group**）
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
 **on-entry ExecutableEntity**
 > 由具有 `ModeActivationKind` 为 `entry` 的 `SwcModeSwitchEvent`（或 `BswModeSwitchEvent`）触发的 `RunnableEntity` 或 `BswSchedulableEntity`，在进入模式时被触发，称为进入时可执行实体（**on-entry ExecutableEntity**）。另见 6.2.4.1 节。
 >
@@ -7141,6 +7177,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR Time Synchronization over Ethernet（以太网时间同步）](cp/R23-11/globaltime/eth_tsyn/index.md)（AUTOSAR_CP_SWS_TimeSyncOverEthernet）
 {: .glossary-source}
 
+**Publisher**
+> 提供发布内容的实际分发。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
 **Pure Local Time Base**
 > 只在本地被设置和读取、不通过 Timesync 模块同步但随时间推进的时基；只支持 **API** 的一个子集。
 >
@@ -7148,6 +7190,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 {: .glossary-source}
 
 ## Q
+
+**QoS**
+> 服务质量（**Quality of Service**）
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
+**QoS Profile**
+> 适用于一个或多个 DDS 实体的 **QoS** 策略值的分组。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
 
 **QSEv**
 > 合格安全事件（**Qualified Security Event**）——通过其过滤器链的安全事件。
@@ -7591,6 +7645,13 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[AUTOSAR RTE（运行时环境）](cp/R23-11/rte/rte/index.md)（AUTOSAR_CP_SWS_RTE）
 {: .glossary-source}
+
+**RTPS**
+> 实时发布-订阅（**Real-Time Publish-Subscribe**）
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
 **Runnable**
 > 可运行体。原子软件组件实现中的一段可由 RTE 启动的指令序列；在任务的上下文中运行。
 >
@@ -8679,6 +8740,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR Memory Access（存储访问）](cp/R23-11/memory/memory_access/index.md)（AUTOSAR_CP_SWS_MemoryAccess）
 {: .glossary-source}
 
+**Subscriber**
+> 提供对由其订阅所产生的数据的实际接收。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
+{: .glossary-source}
+
 **Subset**
 > 来自某个发送方的信息仅被接收方的一个子集接收到。
 >
@@ -9267,6 +9334,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 一个ECU，对在其所有已分配通道上被主动协调的那些PNC充当顶层PNC协调器。该ECU启用了PNC网关功能。如果没有网络中的其他ECU请求这些PNC且同步PNC关闭已启用，顶层PNC协调器会为这些PNC触发一次同步PNC关闭。注意：对于不同的PNC，可以有不同的顶层PNC协调器。但对于同一个PNC只支持一个顶层协调器。
 >
 > 来源：[AUTOSAR Nm（网络管理接口）](cp/R23-11/communication/nm/index.md)（AUTOSAR_CP_SWS_NetworkManagementInterface）
+{: .glossary-source}
+
+**Topic**
+> 表示要发布和订阅的数据的最基本描述。
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
 {: .glossary-source}
 
 **TP**
@@ -10120,6 +10193,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > XML 模式定义（**XML Schema Definition**）
 >
 > 来源：[Application Interfaces User Guide（应用接口用户指南）](cp/R23-11/application_interfaces/user_guide/index.md)（AUTOSAR_CP_EXP_AIUserGuide）
+{: .glossary-source}
+
+**XTYPES**
+> 可扩展类型（**eXtensible Types**）
+>
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）
 {: .glossary-source}
 
 **Xxx_**

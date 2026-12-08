@@ -5,7 +5,7 @@
 > Status: ✅ Type A-compliant · 🔶 Translated pending alignment · ⚠️ Partial · ⛔ Stub · ❌ Missing · 📖 Guide/topic (exempt from the skeleton)
 > Layout (2026-12-08): CP articles live under `cp/<Rxx>/<section>/`, Foundation under `foundation/<Rxx>/<topic>/` (release-partitioned, `Rxx` = source AUTOSAR release); article links below are relative to `docs/autosar/`.
 > Layout (2026-11-11): the ledger is regrouped into two top-level groups — **Unfinished（未完成）** then **Finished（已完成）** — with the per-section subsections preserved inside each group; open program-level work items live under `## Unfinished` → `### Backlog`, ticked records under `## Finished` → `### Backlog records`.
-> Baseline: R23-11 (`~/Workspace/autosar_standard/markdown/`) · Last updated: 2026-11-11 (ledger layout regroup Finished/Unfinished — no article status changed; previous: 2026-11-08 Foundation rs-prs final rows Log and Trace Protocol (PRS) + E2E Protocol (PRS) new-article translations completing the Foundation R23-11 queue; earlier run records live in the git history of this file)
+> Baseline: R23-11 (`~/Workspace/autosar_standard/markdown/`) · Last updated: 2026-12-08 (release-partitioned AUTOSAR layout + R25-11 DDS batch; previous: 2026-11-11 ledger layout regroup — no article status changed; earlier run records live in the git history of this file)
 
 ## Overview
 
@@ -388,6 +388,7 @@ Foundation R23-11 (52 documents, 10 topics). Articles live under `foundation/<Rx
 - ✅ Time Synchronization Protocol Specification（时间同步协议规范） — AUTOSAR_FO_PRS_TimeSyncProtocol (`foundation/protocols/prs_time_sync_protocol/`; R23-11; PRS, skeleton-exempt; protocol items as prose paragraphs with IDs dropped; message-format byte tables + config-parameter table as GFM; Figures 4.1–4.8 embedded; formulas recovered from PDF; tracing chapter + 2 placeholder sections omitted; 2026-11-06)
 - ✅ V2X Remote Access Layer Protocol Specification（V2X 远程访问层协议规范） — AUTOSAR_FO_PRS_V2XRemoteAccessLayer (`foundation/protocols/prs_v2x_remote_access_layer/`)
 - ✅ Requirements on Data Distribution Service（数据分发服务需求） — AUTOSAR_FO_RS_DataDistributionService (`foundation/protocols/rs_data_distribution_service/`)
+- ✅ DDS Service Discovery Protocol Specification（DDS 服务发现协议规范） — AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol (`foundation/R25-11/protocols/prs_dds_service_discovery_protocol/`; R25-11; PRS, skeleton-exempt; protocol items as numbered sub-headings with IDs dropped; use-case + reference + config tables and IDL listing; tracing table omitted with ch.4 intro kept; placeholder sections omitted; 2026-12-08)
 - ✅ Requirements on IPsec Protocol（IPsec 协议需求） — AUTOSAR_FO_RS_IPsecProtocol (`foundation/protocols/rs_ipsec_protocol/`)
 - ✅ Requirements on SOME/IP Protocol（SOME/IP 协议需求） — AUTOSAR_FO_RS_SOMEIPProtocol (`foundation/protocols/rs_someip_protocol/`)
 - ✅ Requirements on SOME/IP Service Discovery Protocol（SOME/IP 服务发现协议需求） — AUTOSAR_FO_RS_SOMEIPServiceDiscoveryProtocol (`foundation/protocols/rs_someip_service_discovery_protocol/`)

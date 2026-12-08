@@ -151,3 +151,52 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 5 — User confirmation gate (2026-11-08: user pre-approved continuation 'confirmed and continue until all article is translated'; final evidence presented at PR)
   - [x] Step 6 — TODO.md row + commit/PR (2026-11-08: issue #319 · PR #320 open against master; worktree ~/Workspace/melodypapa-gst, branch feature/foundation-exp-gst)
 
+---
+
+## DDS documents — R25-11 (new-article batch, 3)
+
+# Sync todo: DDS R25-11 — the three DDS documents that first appear in R25-11
+
+Base: R25-11 (`~/Workspace/autosar_standard/markdown/Foundation/Releases/R25-11/Protocols/` for the two PRS, `Classic_Platform/Releases/R25-11/Communication/` for the CP SWS) · Generated: 2026-12-08 · Queue order = row order
+(Resume = the first row still `[ ]`; all `[x]` = batch complete)
+Steps: ① source resolution + gap analysis · ② in-place translation/completion · ③ Phase A mechanical checks · ④ Phase B evidence · ⑤ user confirmation gate · ⑥ TODO.md row + commit
+> Scope (user request 2026-12-08): the three DDS documents that first appear in R25-11 — the two Foundation PRS (DDS Communication Protocol, DDS Service Discovery Protocol) and the CP SWS DDS Transformer. The existing R23-11 DDS articles (`cp/R23-11/communication/data_distribution/`, `foundation/R23-11/protocols/rs_data_distribution_service/`) are NOT synced in this batch.
+> Layout: release-partitioned tree (2026-12-08) — Foundation PRS under `foundation/R25-11/protocols/<slug>/`, CP SWS under `cp/R25-11/communication/<slug>/`; front-matter `release: R25-11`. The first article creates the R25-11 nav groups and landing pages.
+> Article shape: the two PRS documents are skeleton-exempt (STANDARD.md §7) — mirror the source numbering, drop the requirements-tracing table, item IDs dropped and titles translated (Foundation decision 2026-11-03), placeholder-only sections omitted. The CP SWS Transformer follows the Type A module skeleton.
+> Confirmation: per-article gate (user decision 2026-12-08); one PR for the batch.
+
+- [ ] prs_dds_service_discovery_protocol (AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note: DDS Service Discovery Protocol（DDS 服务发现协议）; target `foundation/R25-11/protocols/prs_dds_service_discovery_protocol/`
+  - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol.md` — 680 lines
+  - Note: Step 1 plan — mirror source ch.1–8; drop §4.1 traceability (pure ID table) but keep the ch.4 intro paragraph; omit placeholder-only 1.2.2 / 3.2 / 6.4 / 8 / appendix A; appendix B → `## A. AUTOSAR 可追溯项变更历史`
+  - Note: related site content: `foundation/R23-11/protocols/rs_data_distribution_service/` (RS, R23-11) and `cp/R23-11/communication/data_distribution/` (CP SWS DDS, R23-11) — cross-link candidates, report-only
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
+
+- [ ] prs_dds_communication_protocol (AUTOSAR_FO_PRS_DDSCommunicationProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note: DDS Communication Protocol（DDS 通信协议）; target `foundation/R25-11/protocols/prs_dds_communication_protocol/`
+  - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_PRS_DDSCommunicationProtocol.md` — 2,082 lines; same PRS conventions as the Service Discovery row
+  - Note: related site content: same DDS cross-link candidates; IDL listings stay verbatim in code fences
+  - [ ] Step 1 — Source resolution + gap analysis
+  - [ ] Step 2 — In-place translation/completion
+  - [ ] Step 3 — Phase A mechanical checks
+  - [ ] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
+
+- [ ] data_distribution_service_transformer (AUTOSAR_CP_SWS_DataDistributionServiceTransformer · Communication · R25-11 markdown · ❌ new article · 🧱 Type A)
+  - Note: Data Distribution Service Transformer（数据分发服务转换器）; target `cp/R25-11/communication/data_distribution_service_transformer/`
+  - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_DataDistributionServiceTransformer.md` — 1,297 lines
+  - Note: Step 1 plan — Type A module skeleton; confirm whether the source has an API chapter (if not, §7 states 不适用 in one sentence)
+  - Note: related site content: `cp/R23-11/communication/data_distribution/` (CP SWS DDS, R23-11) — cross-link candidate, report-only
+  - [ ] Step 1 — Source resolution + gap analysis
+  - [ ] Step 2 — In-place translation/completion
+  - [ ] Step 3 — Phase A mechanical checks
+  - [ ] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
+

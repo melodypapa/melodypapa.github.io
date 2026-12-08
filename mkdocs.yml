@@ -963,6 +963,11 @@ nav:
         - 系统服务:
           - autosar/foundation/R23-11/system_services/index.md
           - "Timing Analysis": autosar/foundation/R23-11/system_services/tr_timing_analysis/index.md
+      - "R25-11":
+        - autosar/foundation/R25-11/index.md
+        - 协议:
+          - autosar/foundation/R25-11/protocols/index.md
+          - "DDS-SD": autosar/foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md
   - EB Tresos:
     - eb_tresos/index.md
     - Guided Configuration: eb_tresos/guided_configuration/index.md
