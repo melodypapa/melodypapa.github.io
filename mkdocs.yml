@@ -887,6 +887,16 @@ nav:
         - 其他:
           - autosar/cp/R23-11/others/index.md
           - "Full-CAN 与 Basic-CAN 的区别": autosar/cp/R23-11/others/full_can_vs_basic_can/index.md
+      - "R25-11":
+        - autosar/cp/R25-11/index.md
+        - "API":
+          - autosar/cp/R25-11/api/index.md
+          - "数据类型清单": autosar/cp/R25-11/api/types.md
+          - "函数清单": autosar/cp/R25-11/api/functions.md
+          - "函数清单(按模块)": autosar/cp/R25-11/api/functions_by_module.md
+        - 通信:
+          - autosar/cp/R25-11/communication/index.md
+          - "DdsXf": autosar/cp/R25-11/communication/data_distribution_service_transformer/index.md
     - Foundation（基础标准）:
       - autosar/foundation/index.md
       - "R23-11":

@@ -2152,7 +2152,19 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **DDS**
 > 数据分发服务（**Data Distribution Service**）。
 >
-> 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
+> 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）、[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
+{: .glossary-source}
+
+**Dds**
+> 数据分发服务基础软件模块（即 **AUTOSAR CP** 中的 **DDS** 中间件实现）。
+>
+> 来源：[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
+{: .glossary-source}
+
+**DdsXf**
+> 数据分发服务转换器（**Data Distribution Service Transformer**），即 **DDS** 转换器。
+>
+> 来源：[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
 {: .glossary-source}
 
 **DDS-RTPS**
@@ -10260,6 +10272,23 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[AUTOSAR CAN NM（CAN网络管理）](cp/R23-11/communication/can_network_management/index.md)（AUTOSAR_CP_SWS_CANNetworkManagement）
 {: .glossary-source}
+
+## 编
+
+**编组**（**Marshalling**）
+> 将应用层的数据元素（`VariableDataPrototype`）和操作（`ClientServerOperation`）复制到 **RTE** 提供的缓冲区中的过程。
+>
+> 来源：[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
+{: .glossary-source}
+
+## 解
+
+**解编组**（**Unmarshalling**）
+> 从 **RTE** 提供的缓冲区中检索数据元素和操作参数、还原为应用层数据的过程。
+>
+> 来源：[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
+{: .glossary-source}
+
 
 **即时网关（on-the-fly gatewaying）**
 > 网关的能力。两个TP 模块之间的路由，其中在接收到所有数据之前（达到指定阈值时）开始转发数据。如果在两个接口之间传输大量数据，则希望能够在从源网络接收所有数据之前在目标网络上开始传输。这样可以节省内存和时间。

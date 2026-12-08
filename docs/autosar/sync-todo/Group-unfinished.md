@@ -195,10 +195,12 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_DataDistributionServiceTransformer.md` — 1,297 lines
   - Note: Step 1 plan — Type A module skeleton; confirm whether the source has an API chapter (if not, §7 states 不适用 in one sentence)
   - Note: related site content: `cp/R23-11/communication/data_distribution/` (CP SWS DDS, R23-11) — cross-link candidate, report-only
-  - [ ] Step 1 — Source resolution + gap analysis
-  - [ ] Step 2 — In-place translation/completion
-  - [ ] Step 3 — Phase A mechanical checks
-  - [ ] Step 4 — Phase B coverage map + fidelity
+  - Note (2026-12-08, translated — awaiting gate): article `cp/R25-11/communication/data_distribution_service_transformer/index.md`; Type A skeleton 1–7 + content continuation §8 时序图（无）、§9 配置规范（无模块配置）、§10 引用的元类（12 类，源 C.x 类表合并跨页拆分）；源 ch.6 追溯表与附录 A 按骨架省略，故 7.x→6.x、8.x→7.x；需求项 41 条以粗体标题 + 段落呈现（ID/上游需求/⌈⌋ 省略）；4 幅内容插图 Figure7-1..7-4 已提取；B.1.1 四列断行表还原为 41 项 ID 列表（表尾截断的 00751/91002 依正文补全），B.1.4 约束 4 项。
+  - Note: tooling — 新增 `cp/R25-11/api/`（gen_api_list.py --release R25-11）；脚本相关内容链接改为随 RELEASE 生成（R23-11 输出不变）。
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks (strict build exit 0 / 0 WARNING; check_indexes 432 targets OK; check_heading_lang OK; fences 14 even; 0 h1-in-body; R25-11 API listing up to date)
+  - [x] Step 4 — Phase B coverage map + fidelity (ch.1–9 + §10 + appendix B; 41 spec items; 4 figures; 4 tables + 12 class tables; source ch.6/A intentionally omitted)
   - [ ] Step 5 — User confirmation gate
   - [ ] Step 6 — TODO.md row + commit
 
