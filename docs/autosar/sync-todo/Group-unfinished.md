@@ -165,7 +165,8 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
 > Article shape: the two PRS documents are skeleton-exempt (STANDARD.md §7) — mirror the source numbering, drop the requirements-tracing table, item IDs dropped and titles translated (Foundation decision 2026-11-03), placeholder-only sections omitted. The CP SWS Transformer follows the Type A module skeleton.
 > Confirmation: per-article gate (user decision 2026-12-08); one PR for the batch.
 
-- [ ] prs_dds_service_discovery_protocol (AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+- [x] prs_dds_service_discovery_protocol (AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note (2026-12-08, done): article `foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md`; commit 19388636. Coverage: ch.1–7 + appendix A; §4.1 tracing table dropped with ch.4 intro kept; 14 requirement items as numbered sub-headings with IDs dropped; appendix B → `## A.` (R24-11 14 added). Placeholder-only 1.2.2/1.3.3/3.2/6.4/ch.8/appendix A omitted.
   - Note: DDS Service Discovery Protocol（DDS 服务发现协议）; target `foundation/R25-11/protocols/prs_dds_service_discovery_protocol/`
   - Note: source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol.md` — 680 lines
   - Note: Step 1 plan — mirror source ch.1–8; drop §4.1 traceability (pure ID table) but keep the ch.4 intro paragraph; omit placeholder-only 1.2.2 / 3.2 / 6.4 / 8 / appendix A; appendix B → `## A. AUTOSAR 可追溯项变更历史`
@@ -174,8 +175,8 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate
+  - [x] Step 6 — TODO.md row + commit (19388636)
 
 - [ ] prs_dds_communication_protocol (AUTOSAR_FO_PRS_DDSCommunicationProtocol · Protocols · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
   - Note: DDS Communication Protocol（DDS 通信协议）; target `foundation/R25-11/protocols/prs_dds_communication_protocol/`
