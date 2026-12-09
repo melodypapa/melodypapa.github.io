@@ -212,7 +212,7 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
 > Layout: release-partitioned tree; front-matter `release: R25-11`.
 > Article shape: Type A module skeleton (STANDARD.md §1); requirement IDs dropped; unchanged R23-11 translations reused verbatim; placeholder-only sections omitted and reported.
 
-- [ ] someip_transformer (AUTOSAR_CP_SWS_SOMEIPTransformer · Communication · R25-11 markdown · ❌ new release page · 🧱 Type A)
+- [x] someip_transformer (AUTOSAR_CP_SWS_SOMEIPTransformer · Communication · R25-11 markdown · ❌ new release page · 🧱 Type A)
   - Note: SOME/IP Transformer（SOME/IP 转换器）; target `cp/R25-11/communication/someip_transformer/`; predecessor `cp/R23-11/communication/someipxf/` (2,187 lines)
   - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_SOMEIPTransformer.md` — 4,068 lines (R23-11 source 2,932)
   - Note: related site content: `cp/R23-11/communication/someipxf/` (predecessor), `cp/R25-11/communication/data_distribution/`, `foundation/R25-11/protocols/prs_dds_communication_protocol/` — cross-link candidates, report-only
@@ -222,8 +222,8 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-10: user confirmed — "确认，提交并开 PR")
+  - [x] Step 6 — TODO.md row + commit (2026-12-10: commit b35ca860 on feature/someip-transformer-r25-11; PR #434 (Closes #433))
   - Note: Step 1 修订（2026-12-10，写作时执行）— 附录编号改为连续编号 `## 9. 引用的元类` / `## 10. …不支持的特性` / `## 11. 示例`（原规划 10/11/12 会在 §8 后留空号，违反 STANDARD「编号直接续接」；§9–§11 内子节改为 9.1–9.32 / 11.1 / 11.1.1 / 11.1.2，表 D.1/D.2→11.1/11.2、图 D.1→11.1）
   - Note: Step 2（2026-12-10）— 以 R23-11 文章为底本按 R25-11 源逐段改写（2,328 行）：新增 §6.1.5 反序列化（7 小节，原内联于 6.1.4.2/6.1.4.3/6.1.4.4.1/6.1.4.4.2/6.1.4.5/6.1.4.9 的反序列化段落迁入并删除）；§6.1.2 字节序改为 00172 新文；新增 00316–00320 默认值、00310/00312/00313、00306/00307 表述；字符串长度字段步骤补 sizeOfStringLengthFields + PRS_SOMEIP_00760/00002 + CONSTR_00001；数组默认改 PRS_SOMEIP_00001；联合默认 PRS_SOMEIP_00121；删除 7.3.3 瞬态故障并重排 6.3.3/6.3.4；§7.1 增加 91002 导入类型表，§7.6 改为 7.6.1 强制（无）+ 7.6.2 可选（91003 Dem_SetEventStatus）；参考文档按 R25 重编号（14 条）；删除 Table 7.2 的 implementsLegacyStringSerialization 行；Table 7.11 的 0x04–0x06 改「已弃用」并去掉旧链接；00209 的 0x89 改「已弃用」（00144/00145 保持原文）；00144 的 dataElement、00145 的 data_1..n 改为「输入输出参数」；7.3.3.2 补客户端 returnValue = 返回码−0x1F 规则；§6.1.3.5 与表 7.7 的「见后文」改为 [SWS_SomeIpXf_00115]；补图 7.2（R23 只留标题未嵌图）
   - Note: Step 2 顺带修正（R23 译文缺陷）— 「基硉数据类型」→「基本数据类型」；动态字符串识别标题误作「定长」→「可变长度」（2 处）；§6.1.4 开头误置的 00169「为了允许迁移…」删除（归入 §6.1.5）；§4.1「附录C」→「第10章」；表 7.5 由空标题改为 Client ID/Session ID 16 位布局表；§2 Service 行删去 R25 已移除的括号补充（14 行与源表一致）
