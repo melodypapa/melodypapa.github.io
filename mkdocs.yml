@@ -898,6 +898,7 @@ nav:
           - autosar/cp/R25-11/communication/index.md
           - "DdsXf": autosar/cp/R25-11/communication/data_distribution_service_transformer/index.md
           - "Dds": autosar/cp/R25-11/communication/data_distribution/index.md
+          - "SOME/IP Xf": autosar/cp/R25-11/communication/someip_transformer/index.md
     - Foundation（基础标准）:
       - autosar/foundation/index.md
       - "R23-11":
