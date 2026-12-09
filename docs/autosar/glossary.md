@@ -2173,16 +2173,34 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
 {: .glossary-source}
 
-**DDS PDU** / **非 DDS PDU**
-> 包含/不包含 **DDS** 数据的 **PDU**（例如：列出或未列在 **DdsAppDataTxPduCollection**、**DdsAppDataRxPduCollection**、**DdsDomainParticipantUnicastRtpsPduCollection** 或 **DdsDomainParticipantMulticastRtpsPduCollection** 容器中的 **PDU**）。
+**DDS-RPC**
+> 基于数据分发服务的远程过程调用（**RPC over DDS**）。
 >
-> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R23-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+**DDS PDU** / **非 DDS PDU**
+> 包含/不包含 **DDS** 数据的 **PDU**（例如：列出或未列在 **DdsAppDataTxPduCollection**、**DdsAppDataRxPduCollection**、**DdsDomainParticipantUnicastRtpsPduCollection**、**DdsDomainMulticastRtpsCollection**、**DdsDomainParticipantDpUnicastRtpsPduCollection** 或 **DdsDomainDpMulticastRtpsPdusCollection** 容器中的 **PDU**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R23-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）、[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 **DDSI**
 > 数据分发服务互操作性（**Data Distribution Service Interoperability**）
 >
 > 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
+{: .glossary-source}
+
+**DR**
+> 数据读取器（**Data Reader**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
+{: .glossary-source}
+
+**DW**
+> 数据写入器（**Data Writer**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 **DE**
@@ -2825,6 +2843,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 扩展数据页（**Extended Data Page**），18 位 **PGN** 的第二位（**MSB** 之后）。
 >
 > 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+{: .glossary-source}
+
+**EDP**
+> 端点发现协议（**Endpoint Discovery Protocol**）。**DDS** 发现机制之一，用于在已发现的远程 **DomainParticipant** 之间交换端点（**DataWriter** / **DataReader**）及其 **QoS** 信息，对应 **OMG DDSI-RTPS** 中的 **SEDP**。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）、[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 **Efx**
@@ -3804,6 +3828,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 新鲜度值
 >
 > 来源：[AUTOSAR SecOC (Secure Onboard Communication)](cp/R23-11/communication/sec_oc/index.md)（AUTOSAR_CP_SWS_SecOc）、[AUTOSAR Time Synchronization over FlexRay（FlexRay 时间同步）](cp/R23-11/globaltime/fr_tsyn/index.md)（AUTOSAR_CP_SWS_TimeSyncOverFlexRay）
+{: .glossary-source}
+
+**FSM**
+> 有限状态机（**Finite State Machine**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 ## G
@@ -6493,6 +6523,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## P
 
+**PDP**
+> 参与者发现协议（**Participant Discovery Protocol**），**RTPS** 发现协议中规定参与者如何在网络中相互发现的协议。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
 **P-Code**
 > 动力总成代码（**Power train code**）
 >
@@ -7723,6 +7759,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 {: .glossary-source}
 
 ## S
+
+**SEDP**
+> 简单端点发现协议（**Simple Endpoints Discovery Protocol**），**DDS** 动态发现过程中用于交换端点（**DataWriter**/**DataReader**）信息的协议。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+**SPDP**
+> 简单参与者发现协议（**Simple Participant Discovery Protocol**），通用参与者发现协议（**PDP**）的唯一标准实现。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
 
 **S/R**
 > 发送方/接收方（**Sender/Receiver**）
@@ -10341,3 +10389,28 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[AUTOSAR CAN NM（CAN网络管理）](cp/R23-11/communication/can_network_management/index.md)（AUTOSAR_CP_SWS_CANNetworkManagement）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）
 {: .glossary-source}
+
+## 服
+
+**服务实例**（**Service Instance**）
+> 实现服务接口（**Service Interface**）的功能实体。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+## 触
+
+**触发器**（**Trigger**）
+> 服务提供方向订阅服务消费方发送的单向通知。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+
+## 字
+
+**字段**（**Field**）
+> 服务提供方上的类型化数据元素，服务消费方可显式读取、修改或订阅。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）
+{: .glossary-source}
+

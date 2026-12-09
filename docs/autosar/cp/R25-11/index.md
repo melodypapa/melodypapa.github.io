@@ -12,6 +12,7 @@ title: "R25-11"
 ## 文章
 
 * [Data Distribution Service Transformer（数据分发服务转换器）](communication/data_distribution_service_transformer/index.md)
+* [Data Distribution Service for Classic Platform（经典平台数据分发服务）](communication/data_distribution/index.md)
 
 ## 相关内容
 
