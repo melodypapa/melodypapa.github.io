@@ -4,6 +4,21 @@ title: "AUTOSAR API 函数清单（按模块）"
 
 本页按模块分表（模块与表内函数均按字母排序）汇总站内已翻译 AUTOSAR 文章中定义的函数：**名称**直达文章中该条目的定义小节，**简述**取自条目「说明」的第一句。**由脚本自动生成，请勿手工编辑**（`python .agents/skills/autosar-translate/scripts/gen_api_list.py`；源：站内已翻译文章的章节标题与「说明」块）。
 
+## Data Distribution Service for Classic Platform（经典平台数据分发服务）（8）
+
+来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](../communication/data_distribution/index.md) · SWS_DataDistributionService
+
+| 函数 | 简述 |
+|---|---|
+| [**Dds_GetVersionInfo**](../communication/data_distribution/index.md#732-dds_getversioninfo) | 返回本模块的版本信息。 |
+| [**Dds_Init**](../communication/data_distribution/index.md#731-dds_init) | 初始化 AUTOSAR Dds 层的接口和变量。 |
+| [**Dds_MainFunction_Rx**](../communication/data_distribution/index.md#751-dds_mainfunction_rx) | Dds 模块用于接收的调度函数。 |
+| [**Dds_MainFunction_Tx**](../communication/data_distribution/index.md#752-dds_mainfunction_tx) | Dds 模块用于发送的调度函数。 |
+| [**Dds_RxIndication**](../communication/data_distribution/index.md#741-dds_rxindication) | 指示从 PDU 路由器接口模块接收到一个 PDU。 |
+| [**Dds_Transmit**](../communication/data_distribution/index.md#733-dds_transmit) | 请求发送一条消息。 |
+| [**Dds_TriggerTransmit**](../communication/data_distribution/index.md#743-dds_triggertransmit) | 在该 API 中，上层模块（被调用模块）应检查可用数据是否适合 PduInfoPtr->SduLength 所报告的缓冲区大小。 |
+| [**Dds_TxConfirmation**](../communication/data_distribution/index.md#742-dds_txconfirmation) | PDU 路由器接口模块确认一个 PDU 的发送，或发送失败。 |
+
 ## Data Distribution Service Transformer（数据分发服务转换器）（1）
 
 来源：[Data Distribution Service Transformer（数据分发服务转换器）](../communication/data_distribution_service_transformer/index.md) · SWS_DataDistributionServiceTransformer

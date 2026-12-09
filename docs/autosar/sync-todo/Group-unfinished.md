@@ -153,7 +153,7 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
 
 ---
 
-## DDS documents — R25-11 (new-article batch, 3)
+## DDS documents — R25-11 (batch, 5)
 
 # Sync todo: DDS R25-11 — the three DDS documents that first appear in R25-11
 
@@ -217,4 +217,19 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 5 — User confirmation gate (2026-12-09: user confirmed "确认并继续 CP")
   - [x] Step 6 — TODO.md row + commit (7fdcf376)
   - Note: glossary decision open — `EDP` already exists as J1939 "扩展数据页"; the RS article's EDP (Endpoint Discovery Protocol) was NOT added as a second definition (rule: substantively different definition is a user decision).
+
+- [ ] data_distribution (AUTOSAR_CP_SWS_DataDistributionService · Communication · R25-11 markdown · ❌ new release page · 🧱 Type A)
+  - Note: Data Distribution Service for Classic Platform（经典平台数据分发服务）; target `cp/R25-11/communication/data_distribution/`; predecessor `cp/R23-11/communication/data_distribution/` (2,606 lines)
+  - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_DataDistributionService.md` — 7,944 lines (R23-11 source 4,074)
+  - Note: Step 1 plan — Type A skeleton; reuse unchanged R23-11 translations verbatim; new/changed content: §5.7 Socket Adaptor; §7.1.1–7.1.2 通信路径/SOA (7.1.2.1/7.1.2.2); §7.1.6 发现机制 (7.1.6.1); §7.2.1.1 序列化 / 7.2.1.2 反序列化 (00734/00726/00728–00731/00735/00736); §7.2.1.3 / 7.2.1.5 Tx/Rx 队列 (00851/00828/00838/00837, 00864/00825/00834/00836); §7.2.1.4 / 7.2.1.6 元数据与发现 PDU (00720/00722/00737, 00721/00738); §7.2.1.7 时间戳 (00873/00859); §7.2.1.8 SOA 需求 (00723, 00900–00931); §7.2.1.9 动态发现需求 (01010–01031); API 行为子需求 (00811–00813, 00821, 00852–00855, 00861–00863, 00871–00872, 00881–00883, 00826–00830); §9.3 发现时序图; §10.2.3 新容器（DdsGeneral、AppData PDU、队列、单播/组播 RTPS PDU、DdsProvidedServiceInstance、DdsConsumedServiceInstance）; 内容附录 C 引用的元类 / D 服务接口元素详述 / E 双向服务元素通信方案 / F 示例; 附录 B 改为 R25-11 唯一变更历史（B.1.x）
+  - Note: Step 1 decisions (2026-12-09) — ① 需求项不提升为标题：源 7.2.1.8.x 深达 5–6 段编号，按 STANDARD §4 会超出 h6；沿用 R23-11 文章体例，需求项内容以散文/粗体引导句并入所属小节，ID 丢弃。② 章节标题层级 = 编号段数 + 1，封顶 `######`（corpus 既有做法，如 software_cluster_connection）。③ 配置章迁移：R23-11 §9.2.3.4 DdsQoSPolicies → §9.2.3.6；R23-11 §9.2.3.3.1.2 组播容器 → §9.2.3.4 DdsDomainMulticastRtpsCollection；新增 §9.2.3.3.1.2 DpUnicast、§9.2.3.3.1.11/.12 Provided/ConsumedServiceInstance、§9.2.3.5 DpMulticast。④ 内容附录按编号续编：§10 引用的元类（源 C）、§11 服务接口元素详述（源 D）、§12 双向服务接口元素功能通信方案（源 E）、§13 示例（源 F）；附录 B 保留字母。⑤ 源 Known Limitations 为 None → 省略。
+  - Note: related site content: `cp/R23-11/communication/data_distribution/` (predecessor), `foundation/R25-11/protocols/rs_data_distribution_service/`, `cp/R25-11/communication/data_distribution_service_transformer/` — cross-link candidates
+  - [x] Step 1 — Source resolution + gap analysis (2026-12-09: source 7,944 lines; heading diff vs R23-11 4,074 lines; new §5.7, §7.1.1/7.1.2/7.1.6, §7.2.1.1–7.2.1.9, API behaviour items, §9.3, config containers, appendices C–F; source ch.6 tracing and appendix A dropped per skeleton)
+  - [x] Step 2 — In-place translation/completion (2026-12-09: 4,307-line article; §1–§5 rewritten to R25-11 source incl. §5.7; §6 rewritten with 通信路径/SOA/QoS/安全/发现 + 6.2.1.1–6.2.1.9 + 6.2.2/6.2.3; §7 API updated (SoAd/TcpIp imported types, service IDs, TriggerTransmit Com validation, optional SoAd APIs); §8 sequence diagrams incl. 8.1.3 + 8.3; §9 config restructured (DdsConfig 7 containers, DpUnicast, Provided/Consumed service instances, multicast move, DpMulticast, QoS renumbered 9.2.3.4→9.2.3.6); appendix B reconstructed for R25-11; §10–§13 content annexes C–F)
+  - Note: Step 2 exclusions — placeholder-only sections omitted: ch.2.2 缩写 (`None`), ch.8.6.3 可配置接口 (`None`), source Known Limitations (`None`). Annex C class-diagram fragments (image_000231/232/234/235/236/239/240/241/242) omitted; the 16 meta-class tables translated in §10. All omissions reported for the Step 5 gate.
+  - Note: Step 2 figures — reused R23-11 Figure7-1/7-6/7-7 + Figure10-1..20; extracted R25-11 artifacts for Figure7-2..7-5/7-8/7-9, Figure9-1..9-6, Figure10-21..24, FigureD-1..7, FigureE-1, FigureF-1..7.
+  - [x] Step 3 — Phase A mechanical checks (2026-12-09: `mkdocs build --strict` exit 0, 0 WARNINGs; `check_indexes` 434 nav targets / 0 broken; `check_heading_lang` OK; `gen_api_list --check` up to date (1 type / 8 functions registered for the article); `link_candidates --apply` 154 lines, all anchors resolve; 0 h1, 0 h7, fence parity 16; `check_api_sync` N/A — the article's API chapter uses grouped 7.1–7.6 sections without 7.2.x/7.3.x numbered API entries)
+  - [x] Step 4 — Phase B coverage map + fidelity (2026-12-09: source §7.1/§7.2/§7.3 all section headings mapped to §6.1/§6.2/§6.3; source 76 inline requirement/constraint IDs — 36 retained verbatim as sanctioned inline cross-references, the rest dropped per Type A with content covered in prose; config container tree matches 10.2.3 tables incl. 00183/00184/00187/00188/00189/00190/00193–00225/00228/00229; API 8 functions vs source 8.3; appendix B item lists match B.1.1–B.1.6)
+  - [x] Step 5 — User confirmation gate (2026-12-09: user approved 确认并提交 after reviewing coverage and the reported omissions)
+  - [ ] Step 6 — TODO.md row + commit
 

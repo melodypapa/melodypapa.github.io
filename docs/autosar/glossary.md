@@ -2180,15 +2180,27 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 {: .glossary-source}
 
 **DDS PDU** / **非 DDS PDU**
-> 包含/不包含 **DDS** 数据的 **PDU**（例如：列出或未列在 **DdsAppDataTxPduCollection**、**DdsAppDataRxPduCollection**、**DdsDomainParticipantUnicastRtpsPduCollection** 或 **DdsDomainParticipantMulticastRtpsPduCollection** 容器中的 **PDU**）。
+> 包含/不包含 **DDS** 数据的 **PDU**（例如：列出或未列在 **DdsAppDataTxPduCollection**、**DdsAppDataRxPduCollection**、**DdsDomainParticipantUnicastRtpsPduCollection**、**DdsDomainMulticastRtpsCollection**、**DdsDomainParticipantDpUnicastRtpsPduCollection** 或 **DdsDomainDpMulticastRtpsPdusCollection** 容器中的 **PDU**）。
 >
-> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R23-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R23-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）、[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 **DDSI**
 > 数据分发服务互操作性（**Data Distribution Service Interoperability**）
 >
 > 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
+{: .glossary-source}
+
+**DR**
+> 数据读取器（**Data Reader**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
+{: .glossary-source}
+
+**DW**
+> 数据写入器（**Data Writer**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 **DE**
@@ -3810,6 +3822,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 新鲜度值
 >
 > 来源：[AUTOSAR SecOC (Secure Onboard Communication)](cp/R23-11/communication/sec_oc/index.md)（AUTOSAR_CP_SWS_SecOc）、[AUTOSAR Time Synchronization over FlexRay（FlexRay 时间同步）](cp/R23-11/globaltime/fr_tsyn/index.md)（AUTOSAR_CP_SWS_TimeSyncOverFlexRay）
+{: .glossary-source}
+
+**FSM**
+> 有限状态机（**Finite State Machine**）。
+>
+> 来源：[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
 {: .glossary-source}
 
 ## G
