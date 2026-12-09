@@ -2,7 +2,7 @@
 title: "R25-11"
 ---
 
-本页面收录从 **AUTOSAR** 发布版本 **R25-11** 翻译的经典平台（**Classic Platform**，**CP**）文档。该版本目前收录数据分发服务（**DDS**）与 SOME/IP 相关的转换器模块，其余模块随翻译进度逐步补充。
+本页面收录从 **AUTOSAR** 发布版本 **R25-11** 翻译的经典平台（**Classic Platform**，**CP**）文档。该版本目前收录数据分发服务转换器（**DdsXf**）、经典平台数据分发服务（**Dds**）与 SOME/IP 转换器（**SomeIpXf**）模块，其余模块随翻译进度逐步补充。
 
 ## 分区
 
@@ -12,6 +12,7 @@ title: "R25-11"
 ## 文章
 
 * [Data Distribution Service Transformer（数据分发服务转换器）](communication/data_distribution_service_transformer/index.md)
+* [Data Distribution Service for Classic Platform（经典平台数据分发服务）](communication/data_distribution/index.md)
 * [AUTOSAR SomeIpXf（SOME/IP转换器）](communication/someip_transformer/index.md)
 
 ## 相关内容
