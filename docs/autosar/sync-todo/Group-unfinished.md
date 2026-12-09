@@ -216,7 +216,7 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 4 — Phase B coverage map + fidelity (ch.1–5 + appendix A; 22 requirements in 8 groups; 12 references; figure 4.1)
   - [x] Step 5 — User confirmation gate (2026-12-09: user confirmed "确认并继续 CP")
   - [x] Step 6 — TODO.md row + commit (7fdcf376)
-  - Note: glossary decision open — `EDP` already exists as J1939 "扩展数据页"; the RS article's EDP (Endpoint Discovery Protocol) was NOT added as a second definition (rule: substantively different definition is a user decision).
+  - Note: glossary (2026-12-09, user decision) — `EDP` now carries two definitions: J1939 "扩展数据页" and DDS "端点发现协议 (Endpoint Discovery Protocol)"; both cite their articles.
 
 - [x] data_distribution (AUTOSAR_CP_SWS_DataDistributionService · Communication · R25-11 markdown · ❌ new release page · 🧱 Type A) — 6e3f6c4a
   - Note: Data Distribution Service for Classic Platform（经典平台数据分发服务）; target `cp/R25-11/communication/data_distribution/`; predecessor `cp/R23-11/communication/data_distribution/` (2,606 lines)

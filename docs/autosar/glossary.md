@@ -2845,6 +2845,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
 {: .glossary-source}
 
+**EDP**
+> 端点发现协议（**Endpoint Discovery Protocol**）。**DDS** 发现机制之一，用于在已发现的远程 **DomainParticipant** 之间交换端点（**DataWriter** / **DataReader**）及其 **QoS** 信息，对应 **OMG DDSI-RTPS** 中的 **SEDP**。
+>
+> 来源：[Requirements on Data Distribution Service（数据分发服务需求）](foundation/R25-11/protocols/rs_data_distribution_service/index.md)（AUTOSAR_FO_RS_DataDistributionService）、[Data Distribution Service for Classic Platform（经典平台数据分发服务）](cp/R25-11/communication/data_distribution/index.md)（AUTOSAR_CP_SWS_DataDistributionService）
+{: .glossary-source}
+
 **Efx**
 > 扩展定点数学库（**Extended Mathematical library - Fixed point**）。
 >
