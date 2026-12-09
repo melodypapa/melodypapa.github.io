@@ -204,3 +204,29 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - [x] Step 5 — User confirmation gate (2026-12-08: user confirmed "确认并提交")
   - [x] Step 6 — TODO.md row + commit (37996b35)
 
+---
+
+## CP SWS R25-11 module articles — release pages
+
+> Scope (user request 2026-12-10): translate the remaining R25-11 Classic Platform SWS module documents as release pages under `cp/R25-11/<section>/<slug>/`, continuing with SOMEIPTransformer. Predecessor articles under `cp/R23-11/` stay untouched.
+> Layout: release-partitioned tree; front-matter `release: R25-11`.
+> Article shape: Type A module skeleton (STANDARD.md §1); requirement IDs dropped; unchanged R23-11 translations reused verbatim; placeholder-only sections omitted and reported.
+
+- [ ] someip_transformer (AUTOSAR_CP_SWS_SOMEIPTransformer · Communication · R25-11 markdown · ❌ new release page · 🧱 Type A)
+  - Note: SOME/IP Transformer（SOME/IP 转换器）; target `cp/R25-11/communication/someip_transformer/`; predecessor `cp/R23-11/communication/someipxf/` (2,187 lines)
+  - Note: source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_SOMEIPTransformer.md` — 4,068 lines (R23-11 source 2,932)
+  - Note: related site content: `cp/R23-11/communication/someipxf/` (predecessor), `cp/R25-11/communication/data_distribution/`, `foundation/R25-11/protocols/prs_dds_communication_protocol/` — cross-link candidates, report-only
+  - Note: Step 1 (2026-12-10) — 结构差异（R25-11 4,068 行 vs R23-11 2,932 行）：① 新增 §7.1.5 反序列化（7.1.5.1–7.1.5.7；00311/00169/00016/00017/00219/00294/00314/00315/00246/00247/00223/00227），R23-11 文章内联在序列化各节的「反序列化」步骤迁入新 §6.1.5。② §7.1.2 Endianess→Endianness；00172 改写为 payload 字节序由 SOMEIPTransformationDescription.byteOrder 定义、未配置时取 PRS_SOMEIP_00369 的 BYTE_ORDER 默认值。③ §7.1.3 新增 00152（消息格式）、00151（转换器选用条件）；§7.1.3.1 拆出 00154/00024–00026（Client ID/Session ID 构造、Rte_Cs_TransactionHandleType）。④ 新增默认值要求 00316 alignment / 00317 sizeOfStructLengthFields / 00318 isDynamicLengthFieldSize / 00319 baseTypeEncoding / 00320 sizeOfArrayLengthFields。⑤ 新增 00306/00307（网络表示 vs ImplementationDataType 序列化）、00310（RESPONSE/ERROR 处理）、00312/00313（自主错误与 CS 响应返回码）、00314/00315（未知 wire type/重复成员）、00300 uint64、00309 数组元素上限。⑥ API 章新增 00138–00150（8.3.2/8.3.3 扩展结构体/标签变换函数）、00214/00215/00229–00233/00264–00266、91002（导入类型）、91003（可选接口）、8.6.1/8.6.2 子节。⑦ 错误分类删除 7.3.3 Transient Faults（文章 6.3.3 瞬态故障删除，生产错误→6.3.3、扩展生产错误→6.3.4）。⑧ 参考文档重编号：[6] 新增 RS_BSWGeneral、[7] RS_Transformer（原[10]，SRS→RS）、[8] SystemTemplate、[9] PlatformTypes、[10] SoftwareComponentTemplate，原[15] SRS_BSWGeneral 删除，全文 [n] 随之更新。
+  - Note: Step 1 规划 — Type A 1–7 + `## 8. 配置规范`（源 ch.9 时序图仅「No sequence diagrams…」占位，按占位例外省略，配置规范由 9 顺延为 8）+ 内容附录按编号续编：`## 10. 引用的元类`（源 B）、`## 11. …不支持的特性`（源 C）、`## 12. 示例`（源 D）；源 A Change History 保留字母 `## A. 变更历史` 置于末尾（R25-11/R24-11/R23-11/R22-11）。源 ch.6 追溯表省略。§2 行集与源表一致（14 项，SOME/IP Service 行去掉括号补充说明）；图 7-1..7-14 复用 R23-11 PNG（R25 无新增图号）。
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
+  - Note: Step 1 修订（2026-12-10，写作时执行）— 附录编号改为连续编号 `## 9. 引用的元类` / `## 10. …不支持的特性` / `## 11. 示例`（原规划 10/11/12 会在 §8 后留空号，违反 STANDARD「编号直接续接」；§9–§11 内子节改为 9.1–9.32 / 11.1 / 11.1.1 / 11.1.2，表 D.1/D.2→11.1/11.2、图 D.1→11.1）
+  - Note: Step 2（2026-12-10）— 以 R23-11 文章为底本按 R25-11 源逐段改写（2,328 行）：新增 §6.1.5 反序列化（7 小节，原内联于 6.1.4.2/6.1.4.3/6.1.4.4.1/6.1.4.4.2/6.1.4.5/6.1.4.9 的反序列化段落迁入并删除）；§6.1.2 字节序改为 00172 新文；新增 00316–00320 默认值、00310/00312/00313、00306/00307 表述；字符串长度字段步骤补 sizeOfStringLengthFields + PRS_SOMEIP_00760/00002 + CONSTR_00001；数组默认改 PRS_SOMEIP_00001；联合默认 PRS_SOMEIP_00121；删除 7.3.3 瞬态故障并重排 6.3.3/6.3.4；§7.1 增加 91002 导入类型表，§7.6 改为 7.6.1 强制（无）+ 7.6.2 可选（91003 Dem_SetEventStatus）；参考文档按 R25 重编号（14 条）；删除 Table 7.2 的 implementsLegacyStringSerialization 行；Table 7.11 的 0x04–0x06 改「已弃用」并去掉旧链接；00209 的 0x89 改「已弃用」（00144/00145 保持原文）；00144 的 dataElement、00145 的 data_1..n 改为「输入输出参数」；7.3.3.2 补客户端 returnValue = 返回码−0x1F 规则；§6.1.3.5 与表 7.7 的「见后文」改为 [SWS_SomeIpXf_00115]；补图 7.2（R23 只留标题未嵌图）
+  - Note: Step 2 顺带修正（R23 译文缺陷）— 「基硉数据类型」→「基本数据类型」；动态字符串识别标题误作「定长」→「可变长度」（2 处）；§6.1.4 开头误置的 00169「为了允许迁移…」删除（归入 §6.1.5）；§4.1「附录C」→「第10章」；表 7.5 由空标题改为 Client ID/Session ID 16 位布局表；§2 Service 行删去 R25 已移除的括号补充（14 行与源表一致）
+  - Note: Step 3（2026-12-10）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 433 targets、270 pages、39 landings、0 broken）；check_heading_lang OK；link_candidates --apply：8 处章引用/共 109 行改写，二次运行 0 变更，全部锚点可解析（工具自动为类名补 §9 锚点，如 SenderReceiverInterface→#924-…，与全站工具行为一致）；卫生检查 0 × `^# ` / `\<` / `{DRAFT}`，70 个代码围栏成对且围栏内无中文
+  - Note: Step 4（2026-12-10）— 覆盖：源 ch.1–5 → §1–§5；ch.7 → §6（7.1.1–7.1.5.7 → 6.1.1–6.1.5.7，7.2.1–7.2.4.2.1 → 6.2.1–6.2.4.2.1，7.3.1–7.3.4 → 6.3.1–6.3.4）；ch.8 → §7（8.1–8.6.2 → 7.1–7.6.2）；ch.9 占位省略；ch.10 → §8；附录 B/C/D → §9/§10/§11；附录 A → `## A.`（R25/R24/R23/R22 四段）；ch.6 追溯省略（骨架豁免）。省略项：源 ch.9 时序图（仅占位句）与 ch.6 追溯表——均已在文章中不设标题，符合占位与骨架规则，请用户复核。图 14 张全部嵌入（含补入的 Figure7-2）
+
