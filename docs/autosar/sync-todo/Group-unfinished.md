@@ -277,7 +277,7 @@ Pending inventory (57, source lines in parentheses):
 
 Queue rows (created per document as the batch proceeds; resume = first `[ ]` row here):
 
-- [ ] fo_exp_qos_policies_someip (AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP · CommunicationManagement · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+- [x] fo_exp_qos_policies_someip (AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP · CommunicationManagement · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
   - Note: QoSPoliciesInTheScopeOfSOMEIP（SOME/IP 范围内的 QoS 策略）; source `Foundation/Releases/R25-11/CommunicationManagement/AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP.md` — 473 lines
   - Note: related site content: `cp/R23-11/communication/someipxf/`, `cp/R25-11/communication/someip_transformer/`, `foundation/R25-11/protocols/prs_dds_communication_protocol/` — cross-link candidates
   - Note: Step 1（2026-12-11）— 源文档确认 473 行；除 `AUTOSAR_CP_SWS_...` 外 R25-11 `CommunicationManagement/` 下其余 7 篇（TSN EXP、RS E2E/IEEE1722/DebugTraceProfile/LogAndTrace/MACsec/NetworkManagement）在 R23-11 均存在，故本条是本分区唯一的新增文档。章节清单：ch.1（1.1 目标 / 1.2 范围）、ch.2（2.1 缩略语 7 行 / 2.2 术语 2 行）、ch.3.1 输入文档 6 条、ch.4（5 组 / 4.1.1–4.5.3 共 12 条策略）、ch.5 使用 SOME/IP 实现（5.1–5.12，各小节内为**无编号**子标题 TCP/UDP、E2E、方法、系统健康监控、相关性及状态、事件、字段）、ch.6 状态 + 表 6.1、附录 A.1。无需求追溯章、无占位小节、无内容插图（源文档 18 个 image 引用全部是 4 类重复的页眉页脚装饰图，按 hash 去重后为 0）。目标目录 `foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/`，需新建 `communication_management/` 分区 landing（R25-11 下此前只有 protocols/）。
@@ -288,10 +288,10 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-11: user confirmed — "好的，提交并创建 PR"；偏差 ①–⑤ 按现稿接受)
+  - [x] Step 6 — TODO.md row + commit (2026-12-11: commit 22db11b8 on feature/r25-11-only-docs; PR #436 (Closes #435))
 
-- [ ] rs_vdp (AUTOSAR_FO_RS_VDP · Protocols · R25-11 markdown + bundled PDF · ❌ new article · 📖 skeleton-exempt)
+- [x] rs_vdp (AUTOSAR_FO_RS_VDP · Protocols · R25-11 markdown + bundled PDF · ❌ new article · 📖 skeleton-exempt)
   - Note: Requirements on Vehicle Data Protocol（车辆数据协议需求）; source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_RS_VDP.md` — 302 lines; PDF sibling `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_RS_VDP.pdf`（13 页）用于修补转换器打散的单元格
   - Note: related site content: `foundation/R25-11/protocols/prs_dds_communication_protocol/`、`foundation/R25-11/protocols/rs_data_distribution_service/`、`foundation/R23-11/communication_management/exp_time_sensitive_network_features/` — VDP 与 DDS/SOME/IP 的 QoS 策略、TSN 特性说明互为背景
   - Note: Step 1（2026-12-11）— 章节：ch.1 文档范围（含 Figure 1.1 车辆架构图）、ch.2 所用约定（2.1 文档约定，引用 TPS_STDT_00078/00053）、ch.3 缩略语（表 3.1，6 行：VDP/Remote ECU/Central ECU/HPC/Data point/Data point sample）、ch.4 需求规格（4.1 功能概述 + 表 4.1 用例 UC_VDP_00001；4.2 功能需求 9 条：00001–00006、00011、00009、00010）、ch.5 参考文献（2 条）、附录 A（A.1 + A.1.1–A.1.6，表 A.1 = R24-11 新增 9 条）。无需求追溯章、无占位小节。图：仅 image_000004 为内容图（其余 12 个 image 引用按 hash 去重为 3 类页眉页脚装饰图）。转换器缺陷：00006 与 00011 的 Rationale 单元格被打散/截断，00009 的 Additional Information 并入 Description
@@ -302,5 +302,5 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-11: user confirmed — "好的，提交并创建 PR"；偏差 ①② 按现稿接受，③ VDP 术语冲突保持现状并记为后续决定)
+  - [x] Step 6 — TODO.md row + commit (2026-12-11: commit 22db11b8 on feature/r25-11-only-docs; PR #436 (Closes #435))
