@@ -977,11 +977,15 @@ nav:
           - "Timing Analysis": autosar/foundation/R23-11/system_services/tr_timing_analysis/index.md
       - "R25-11":
         - autosar/foundation/R25-11/index.md
+        - 通信管理:
+          - autosar/foundation/R25-11/communication_management/index.md
+          - "QoS": autosar/foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md
         - 协议:
           - autosar/foundation/R25-11/protocols/index.md
           - "DDS-SD": autosar/foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md
           - "DDS-Comm": autosar/foundation/R25-11/protocols/prs_dds_communication_protocol/index.md
           - "RS-DDS": autosar/foundation/R25-11/protocols/rs_data_distribution_service/index.md
+          - "RS-VDP": autosar/foundation/R25-11/protocols/rs_vdp/index.md
   - EB Tresos:
     - eb_tresos/index.md
     - Guided Configuration: eb_tresos/guided_configuration/index.md

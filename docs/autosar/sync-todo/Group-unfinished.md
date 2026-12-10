@@ -259,3 +259,48 @@ Steps: ① source resolution + gap analysis · ② in-place translation/completi
   - Note: Step 3（2026-12-10）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 433 targets、270 pages、39 landings、0 broken）；check_heading_lang OK；link_candidates --apply：8 处章引用/共 109 行改写，二次运行 0 变更，全部锚点可解析（工具自动为类名补 §9 锚点，如 SenderReceiverInterface→#924-…，与全站工具行为一致）；卫生检查 0 × `^# ` / `\<` / `{DRAFT}`，70 个代码围栏成对且围栏内无中文
   - Note: Step 4（2026-12-10）— 覆盖：源 ch.1–5 → §1–§5；ch.7 → §6（7.1.1–7.1.5.7 → 6.1.1–6.1.5.7，7.2.1–7.2.4.2.1 → 6.2.1–6.2.4.2.1，7.3.1–7.3.4 → 6.3.1–6.3.4）；ch.8 → §7（8.1–8.6.2 → 7.1–7.6.2）；ch.9 占位省略；ch.10 → §8；附录 B/C/D → §9/§10/§11；附录 A → `## A.`（R25/R24/R23/R22 四段）；ch.6 追溯省略（骨架豁免）。省略项：源 ch.9 时序图（仅占位句）与 ch.6 追溯表——均已在文章中不设标题，符合占位与骨架规则，请用户复核。图 14 张全部嵌入（含补入的 Figure7-2）
 
+---
+
+## R25-11-only documents — new-to-release batch (57)
+
+> Scope (user request 2026-12-11): translate the documents that exist only in the R25-11 release (no R23-11 counterpart) before syncing documents that already exist in both releases. Inventory computed 2026-12-11 = R25-11 markdown filenames minus R23-11 filenames minus every `spec:` already used by a site article (220 scanned).
+> Already delivered from this set: `AUTOSAR_CP_SWS_DataDistributionServiceTransformer`, `AUTOSAR_FO_PRS_DDSCommunicationProtocol`, `AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol` (PR #430/#432).
+> Order: smallest source first; each document gets its own row when the run starts (this section lists the pending set). CP SWS documents follow the Type A module skeleton; CP RS and all Foundation RS/PRS/TR/EXP are skeleton-exempt (STANDARD.md §7).
+> Note: 44 of the 57 are RS/PRS/TR/EXP documents whose SWS counterpart may already have an R23-11 article — the new page is for the *requirements* document, not a replacement of the module article.
+
+Pending inventory (57, source lines in parentheses):
+
+- CP RS — HWTestManager (297) · Transformer (444) · I2CDriver (346) · DIODriver (358) · PortDriver (361) · TimeService (383) · OCUDriver (404) · RAMTest (430) · WatchdogDriver (442) · MCUDriver (448) · BusMirroring (479) · Libraries (501) · FunctionInhibitionManager (512) · PWMDriver (515) · FlashTest (539) · XCP (592) · GPTDriver (599) · SPALGeneral (673) · ADCDriver (681) · CoreTest (694) · ICUDriver (696) · IPDUMultiplexer (747) · SoftwareClusterConnection (749) · SPIHandlerDriver (760) · ChineseV2XCommunication (823) · IOHWAbstraction (849) · COM (869) · MemoryHWAbstractionLayer (946) · MemoryServices (949) · Gateway (969) · V2XCommunication (1052) · OS (1124) · LIN (1151) · CryptoStack (1294) · SAEJ1939 (1318) · ModeManagement (1963) · CAN (2369) · BSWGeneral (2605) · FlexRay (2615) · Ethernet (2644) · RTE (3005)
+- CP SWS (new modules) — MSFLibrary (612) · I2CDriver (2323) · SAEJ1939FunctionalSafetyCommProtocol (2363) · VDPCMRemote (2693) · ISO15118Charging (5971)
+- CP TR — WorkflowExample (971) · VFB (3893)
+- Foundation — RS_VDP (302) · EXP_QoSPoliciesInTheScopeOfSOMEIP (473) · RS_SecureOnboardCommunication (528) · PRS_SecOCProtocol (689) · TR_SecurityEventsSpecification (1740) · PRS_TimeSyncOverEthernetProtocol (2676) · PRS_TimeSyncOverCANProtocol (2739) · PRS_VDP (3715) · TR_Features (3821)
+
+Queue rows (created per document as the batch proceeds; resume = first `[ ]` row here):
+
+- [ ] fo_exp_qos_policies_someip (AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP · CommunicationManagement · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note: QoSPoliciesInTheScopeOfSOMEIP（SOME/IP 范围内的 QoS 策略）; source `Foundation/Releases/R25-11/CommunicationManagement/AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP.md` — 473 lines
+  - Note: related site content: `cp/R23-11/communication/someipxf/`, `cp/R25-11/communication/someip_transformer/`, `foundation/R25-11/protocols/prs_dds_communication_protocol/` — cross-link candidates
+  - Note: Step 1（2026-12-11）— 源文档确认 473 行；除 `AUTOSAR_CP_SWS_...` 外 R25-11 `CommunicationManagement/` 下其余 7 篇（TSN EXP、RS E2E/IEEE1722/DebugTraceProfile/LogAndTrace/MACsec/NetworkManagement）在 R23-11 均存在，故本条是本分区唯一的新增文档。章节清单：ch.1（1.1 目标 / 1.2 范围）、ch.2（2.1 缩略语 7 行 / 2.2 术语 2 行）、ch.3.1 输入文档 6 条、ch.4（5 组 / 4.1.1–4.5.3 共 12 条策略）、ch.5 使用 SOME/IP 实现（5.1–5.12，各小节内为**无编号**子标题 TCP/UDP、E2E、方法、系统健康监控、相关性及状态、事件、字段）、ch.6 状态 + 表 6.1、附录 A.1。无需求追溯章、无占位小节、无内容插图（源文档 18 个 image 引用全部是 4 类重复的页眉页脚装饰图，按 hash 去重后为 0）。目标目录 `foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/`，需新建 `communication_management/` 分区 landing（R25-11 下此前只有 protocols/）。
+  - Note: Step 2（2026-12-11）— 全篇翻译（源 ch.1–6 + 附录 A → §1–§5 + §6 + §A，源编号原样镜像）；ch.5 的无编号子标题保留为无编号 `####`（协议名 TCP/UDP、E2E 不译，其余为中文直译）；ch.2 按站内格式改为粗体术语行 + 引用块（7 缩略语 + 2 术语，行序与源表一致）；表 5.1 / 表 6.1 为 GFM；引用注册表放在 §3.1（`ref-1..6` 隐藏锚点，10 处 `[n]` 全部可跳转），不再重复文末注册表（EXP_SystemHealthMonitoring 先例）。顺带处理：表 5.1 的机制列 Counter → 计数器（与 prs_e2e_protocol 同表译法一致）；表 6.1 源文档尾注「Current status of common QoS policies in SOME/IP.」上移为表前说明句；源表 5.1 标题被转换器合并了两句（caption + 副标题），副标题语义已由正文「使用 E2E 可以检测以下故障：」承接
+  - Note: Step 3（2026-12-11）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 437 targets、AUTOSAR 274 pages、40 landings、0 broken）；check_heading_lang OK；`^# ` / `\<` / `{DRAFT}` 均 0；需求 ID 0；ch.2 切片内表格行 0、术语行 9（7+2）；构建产物内 `#57-表示`、`#a1-adaptive-中表示策略的实现`、`#ref-1..6`、`#6-状态` 锚点全部存在，全文内部链接 100% 可解析；link census：标识符提及 0（无 API 章）、章引用 UNRESOLVED 2（`4.2.6` / `4.2.5` 是 [1] SOME/IP 协议规范自身的章号，保持散文不链）、`[n]` 引用 10/10 已链、参见/参考行 7（report-only）、跨文章模块提及 0；`link_candidates --apply` 二次运行 0 变更（幂等）；`gen_api_list` 与 `check_api_sync` 不适用（Foundation EXP，无 API 章、不进 API 列表）；glossary.md 已按「一词一译、追加来源」规则把本文档追加到 DDS/E2E/QoS/SOME/IP/TCP/UDP/Jitter/Latency 的「来源」行，并新增 `## Z` 节的 **Zenoh**
+  - Note: Step 4（2026-12-11）— 覆盖：源 ch.1→§1、ch.2→§2、ch.3.1→§3.1、ch.4（4.1–4.5 + 12 个 4.x.y）→§4 全镜像、ch.5（5.1–5.12 + 子标题）→§5 全镜像、ch.6 + 表 6.1→§6、附录 A + A.1→§A/A.1；表 5.1 11 行逐行对应源表（故障名沿用 prs_e2e_protocol 的既有译法），表 6.1 12 行逐行对应（支持/不相关/部分支持）；省略项：无（本文件无追溯章、无占位小节、无插图）。偏差（请用户复核）：① ch.5 无编号子标题按源层级保留为无编号 `####`，未自行编号；② 表 5.1 机制列 Counter 译作「计数器」；③ 表 6.1 尾注句上移为表前说明；④ 第 6 章引用手工改为 `第[6](#6-状态)章`（工具未捕获该形式，属其已应用类）；⑤ `link_candidates --apply` 对 `#a1-adaptive-中表示策略的实现` 报 UNRESOLVED ANCHORS —— 工具 slug 与 Material 实际生成的 id 不同，构建产物中该 id 存在，链接可用
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
+
+- [ ] rs_vdp (AUTOSAR_FO_RS_VDP · Protocols · R25-11 markdown + bundled PDF · ❌ new article · 📖 skeleton-exempt)
+  - Note: Requirements on Vehicle Data Protocol（车辆数据协议需求）; source `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_RS_VDP.md` — 302 lines; PDF sibling `Foundation/Releases/R25-11/Protocols/AUTOSAR_FO_RS_VDP.pdf`（13 页）用于修补转换器打散的单元格
+  - Note: related site content: `foundation/R25-11/protocols/prs_dds_communication_protocol/`、`foundation/R25-11/protocols/rs_data_distribution_service/`、`foundation/R23-11/communication_management/exp_time_sensitive_network_features/` — VDP 与 DDS/SOME/IP 的 QoS 策略、TSN 特性说明互为背景
+  - Note: Step 1（2026-12-11）— 章节：ch.1 文档范围（含 Figure 1.1 车辆架构图）、ch.2 所用约定（2.1 文档约定，引用 TPS_STDT_00078/00053）、ch.3 缩略语（表 3.1，6 行：VDP/Remote ECU/Central ECU/HPC/Data point/Data point sample）、ch.4 需求规格（4.1 功能概述 + 表 4.1 用例 UC_VDP_00001；4.2 功能需求 9 条：00001–00006、00011、00009、00010）、ch.5 参考文献（2 条）、附录 A（A.1 + A.1.1–A.1.6，表 A.1 = R24-11 新增 9 条）。无需求追溯章、无占位小节。图：仅 image_000004 为内容图（其余 12 个 image 引用按 hash 去重为 3 类页眉页脚装饰图）。转换器缺陷：00006 与 00011 的 Rationale 单元格被打散/截断，00009 的 Additional Information 并入 Description
+  - Note: Step 2（2026-12-11）— 目标 `foundation/R25-11/protocols/rs_vdp/`；全篇翻译（源 ch.1–5 + 附录 A → §1–§5 + §A）。9 条需求按源文档正文顺序编号为 4.2.1–4.2.9（条目标识 ID 丢弃，标题译中文；卡片字段按源顺序：描述 / 附加信息 / 理由 / 适用平台 / 依赖项 / 用例 / 支撑材料）；00006 与 00011 的理由按 PDF 第 9–10 页重建（"To minimize the impact … sampling must be resumed." / "VDP must be a stateful protocol … a sequence counter … would provide a mean to identify when a control message was lost."）；00002/00009 的 Additional Information 独立成行；表 4.1 用例表与表 A.1 变更表按 GFM（表 A.1 只留标题列）；附录 A.2–A.6 的 none → 无；Figure 1.1 从源产物提取为 `Figure1-1.png`（自身四周留白仅 0–3 px，按规则加 12 px 白边）；ch.1 的图内文字溢出（Zone1/Zone2/Zone3、Remote ECUs providing data）不作为正文；ch.2 的 [TPS_STDT_00078]/[TPS_STDT_00053] 属源文档自带的规范性行内引用，按 2026-11-07 规则原样保留
+  - Note: Step 3（2026-12-11）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 438 targets、AUTOSAR 275 pages、40 landings、0 broken）；check_heading_lang OK；`^# ` / `\<` / `{DRAFT}` 均 0；需求 ID 仅 2 处源文档自带的 TPS_STDT 行内引用；ch.3 切片表格行 0、术语行 6（= 源表 6 行）；link census：标识符 0、章引用 0、`[n]` 引用 3/3 已链（2 条 UNRESOLVED 为注册表行自身，与 rs_data_distribution_service 同样表现，工具已知行为）、参见行 2（report-only）、跨文章提及 0；`--apply` 0 变更（幂等）；glossary.md 新增 Central ECU / Data point / Data point sample / HPC / Remote ECU 五条
+  - Note: Step 4（2026-12-11）— 覆盖：源 ch.1→§1（含图1.1）、ch.2/2.1→§2/2.1、ch.3→§3、ch.4/4.1/4.2→§4/4.1/4.2（9 条需求）、ch.5→§5（ref-1..2）、附录 A/A.1/A.1.1–A.1.6→§A/A.1/A.1.1–A.1.6；表 4.1 一行、表 A.1 九行逐行对应；省略项：无。偏差（请用户复核）：① 需求条按源文档正文顺序编号，故 4.2.7 对应 00011、4.2.8 对应 00009、4.2.9 对应 00010（未按 ID 升序重排）；② 附录 A.1 标题保留源文档的「依据 AUTOSAR 版本 R24-11」措辞，而其 A.1.4–A.1.6 已覆盖 R25-11；③ glossary 中 **VDP** 已由 V2X 系列文章定义为「车辆数据提供者（Vehicle Data provider）」，与本篇「车辆数据协议（Vehicle Data Protocol）」语义不同 —— 按「一词一译、异义须用户决定」规则未新增第二条，待用户决定是否拆分/并列
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit

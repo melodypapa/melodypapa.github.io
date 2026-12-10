@@ -1396,6 +1396,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR Diagnostic Communication Manager（诊断通信管理器）](cp/R23-11/diagnostics/diagnostic_communication_manager/index.md)（AUTOSAR_CP_SWS_DiagnosticCommunicationManager）
 {: .glossary-source}
 
+**Central ECU**
+> 中央 **ECU** 是车辆中央数据采集单元所在的位置，它汇集来自远程 **ECU** 的、由 **VDP** 提供的全部数据。
+>
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
+{: .glossary-source}
+
 **CF**
 > 连续帧，传输协议术语。
 >
@@ -2108,6 +2114,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR SecOC (Secure Onboard Communication)](cp/R23-11/communication/sec_oc/index.md)（AUTOSAR_CP_SWS_SecOc）
 {: .glossary-source}
 
+**Data point**
+> 数据点指车辆内部具有明确定义语义、可被采集的数据资源（例如车速）。
+>
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
+{: .glossary-source}
+
+**Data point sample**
+> 数据点样本指在特定时刻获取的数据点的值（例如 12 点时的车速）。
+>
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
+{: .glossary-source}
+
 **data semantic**
 > 当数据被分布时，最后接收到的值是所关注的（last-is-best 语义）；因此 `SwDataDefProps` 的 `swImplPolicy` 属性所声明的软件实现策略不应为 `queued`（**data semantic**，数据语义）。
 >
@@ -2152,7 +2170,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **DDS**
 > 数据分发服务（**Data Distribution Service**）。
 >
-> 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）、[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
+> 来源：[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）、[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **Dds**
@@ -2667,7 +2685,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **E2E**
 > 端到端保护（**End-To-End Protection**）。
 >
-> 来源：[E2E Transformer (E2E转换器)](cp/R23-11/communication/e2e_transformer/index.md)（AUTOSAR_CP_SWS_E2ETransformer）
+> 来源：[E2E Transformer (E2E转换器)](cp/R23-11/communication/e2e_transformer/index.md)（AUTOSAR_CP_SWS_E2ETransformer）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **E2E Profile**
@@ -4205,6 +4223,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Software Cluster Connection（软件集群连接）](cp/R23-11/system_services/software_cluster_connection/index.md)（AUTOSAR_CP_SWS_SoftwareClusterConnection）、[AUTOSAR RTE（运行时环境）](cp/R23-11/rte/rte/index.md)（AUTOSAR_CP_SWS_RTE）
 {: .glossary-source}
 
+**HPC**
+> 高性能计算机（**High performance computer**）或高性能计算机器（**High performance computing machine**）。
+>
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
+{: .glossary-source}
+
 **HSM**
 > 硬件安全模块（**Hardware Security Module**），专用安全 **MCU** 的内核。
 >
@@ -4892,7 +4916,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Jitter**
 > 最长延迟和最短延迟之间的差异（例如，最坏情况执行时间 - 最佳情况执行时间）。
 >
-> 来源：[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
+> 来源：[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **JLEF**
@@ -5045,7 +5069,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Latency**
 > 时序事件链的延迟描述激励发生与相应响应发生之间的持续时间。
 >
-> 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
+> 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 
@@ -7242,7 +7266,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **QoS**
 > 服务质量（**Quality of Service**）
 >
-> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
+> 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **QoS Profile**
@@ -7383,6 +7407,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 软件部件能够在不同硬件环境中执行而不改变该软件部件代码的能力。
 >
 > 来源：[TR Glossary（AUTOSAR 术语表）](foundation/R23-11/general/tr_glossary/index.md)（AUTOSAR_FO_TR_Glossary）
+{: .glossary-source}
+
+**Remote ECU**
+> 远程 **ECU** 是数据资源的所有者，功能集群可在其中本地访问以获取该数据。
+>
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
 {: .glossary-source}
 
 **Remote Procedure Call**
@@ -8502,7 +8532,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **SOME/IP**
 > 可扩展的面向服务的基于IP的中间件（**Scalable service-Oriented MiddlwarE over IP**）。
 >
-> 来源：[AUTOSAR SD（服务发现）](cp/R23-11/communication/service_discovery/index.md)（AUTOSAR_CP_SWS_ServiceDiscovery）、[AUTOSAR SomeIpXf（SOME/IP转换器）](cp/R23-11/communication/someipxf/index.md)（AUTOSAR_CP_SWS_SOMEIPTransformer）、[AUTOSAR SomeIpTp（SOME/IP传输协议）](cp/R23-11/communication/someiptp/index.md)（AUTOSAR_CP_SWS_SOMEIPTransportProtocol）、[Explanation of System Health Monitoring（系统健康监控说明）](foundation/R23-11/health_monitoring/exp_system_health_monitoring/index.md)（AUTOSAR_FO_EXP_SystemHealthMonitoring）、[Requirements on SOME/IP Protocol（SOME/IP 协议需求）](foundation/R23-11/protocols/rs_someip_protocol/index.md)（AUTOSAR_FO_RS_SOMEIPProtocol）、[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
+> 来源：[AUTOSAR SD（服务发现）](cp/R23-11/communication/service_discovery/index.md)（AUTOSAR_CP_SWS_ServiceDiscovery）、[AUTOSAR SomeIpXf（SOME/IP转换器）](cp/R23-11/communication/someipxf/index.md)（AUTOSAR_CP_SWS_SOMEIPTransformer）、[AUTOSAR SomeIpTp（SOME/IP传输协议）](cp/R23-11/communication/someiptp/index.md)（AUTOSAR_CP_SWS_SOMEIPTransportProtocol）、[Explanation of System Health Monitoring（系统健康监控说明）](foundation/R23-11/health_monitoring/exp_system_health_monitoring/index.md)（AUTOSAR_FO_EXP_SystemHealthMonitoring）、[Requirements on SOME/IP Protocol（SOME/IP 协议需求）](foundation/R23-11/protocols/rs_someip_protocol/index.md)（AUTOSAR_FO_RS_SOMEIPProtocol）、[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **SOME/IP-SD**
@@ -9080,7 +9110,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **TCP**
 > Transmission Control Protocol —— 传输控制协议。
 >
-> 来源：[AUTOSAR DoIP（基于 IP 的诊断）](cp/R23-11/communication/diagnostic_over_ip/index.md)（SWS_DiagnosticOverIP）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）、[AUTOSAR Ethernet Interface（以太网接口）](cp/R23-11/communication/ethernet_interface/index.md)（AUTOSAR_CP_SWS_EthernetInterface）、[AUTOSAR TcpIp（TCP/IP协议栈）](cp/R23-11/communication/tcpip/index.md)（AUTOSAR_CP_SWS_TcpIp）、[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
+> 来源：[AUTOSAR DoIP（基于 IP 的诊断）](cp/R23-11/communication/diagnostic_over_ip/index.md)（SWS_DiagnosticOverIP）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）、[AUTOSAR Ethernet Interface（以太网接口）](cp/R23-11/communication/ethernet_interface/index.md)（AUTOSAR_CP_SWS_EthernetInterface）、[AUTOSAR TcpIp（TCP/IP协议栈）](cp/R23-11/communication/tcpip/index.md)（AUTOSAR_CP_SWS_TcpIp）、[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **TCP socket connection**
@@ -9664,7 +9694,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **UDP**
 > User Datagram Protocol —— 用户数据报协议。
 >
-> 来源：[AUTOSAR DoIP（基于 IP 的诊断）](cp/R23-11/communication/diagnostic_over_ip/index.md)（SWS_DiagnosticOverIP）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）、[AUTOSAR TcpIp（TCP/IP协议栈）](cp/R23-11/communication/tcpip/index.md)（AUTOSAR_CP_SWS_TcpIp）、[AUTOSAR V2X Basic Transport（V2X基本传输协议）](cp/R23-11/communication/v2x_basictp/index.md)（AUTOSAR_CP_SWS_V2XBasicTransport）、[AUTOSAR V2X GeoNetworking（V2X地理网络）](cp/R23-11/communication/v2x_geonet/index.md)（AUTOSAR_CP_SWS_V2XGeoNetworking）、[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）
+> 来源：[AUTOSAR DoIP（基于 IP 的诊断）](cp/R23-11/communication/diagnostic_over_ip/index.md)（SWS_DiagnosticOverIP）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）、[AUTOSAR TcpIp（TCP/IP协议栈）](cp/R23-11/communication/tcpip/index.md)（AUTOSAR_CP_SWS_TcpIp）、[AUTOSAR V2X Basic Transport（V2X基本传输协议）](cp/R23-11/communication/v2x_basictp/index.md)（AUTOSAR_CP_SWS_V2XBasicTransport）、[AUTOSAR V2X GeoNetworking（V2X地理网络）](cp/R23-11/communication/v2x_geonet/index.md)（AUTOSAR_CP_SWS_V2XGeoNetworking）、[Firewall（防火墙）](cp/R23-11/security/firewall/index.md)（SWS_Firewall）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 **UDP socket connection**
@@ -10273,6 +10303,14 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 横摆角速度控制（**Yaw Rate Control**）
 >
 > 来源：[Explanation of Application Interfaces of the Chassis Domain（底盘域应用接口说明）](cp/R23-11/application_interfaces/chassis/index.md)（AUTOSAR_CP_EXP_AIChassis）
+{: .glossary-source}
+
+## Z
+
+**Zenoh**
+> 零开销网络协议（**Zero Overhead Network Protocol**）。
+>
+> 来源：[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
 ## 上
