@@ -201,7 +201,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **ADC**
 > 模数转换器（**Analogue Digital Converter**）
 >
-> 来源：[AUTOSAR ADC Driver（模数转换器驱动）](cp/R23-11/io/adc_driver/index.md)（SWS_ADCDriver）
+> 来源：[AUTOSAR ADC Driver（模数转换器驱动）](cp/R23-11/io/adc_driver/index.md)（SWS_ADCDriver）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **ADC Channel**
@@ -889,7 +889,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **BIST**
 > 内建自测试（**Built in Self Test**）
 >
-> 来源：[AUTOSAR CoreTest（内核测试）](cp/R23-11/mcal/core_test/index.md)（SWS_CoreTest）、[Overview of Functional Safety Measures in AUTOSAR（AUTOSAR 功能安全措施概览）](cp/R23-11/safety/functional_safety_measures/index.md)（AUTOSAR_CP_EXP_FunctionalSafetyMeasures）、[Hardware Test Management startup shutdown（硬件测试管理启动和关闭）](cp/R23-11/system_services/hw_test_manager/index.md)（AUTOSAR_CP_SWS_HWTestManager）
+> 来源：[AUTOSAR CoreTest（内核测试）](cp/R23-11/mcal/core_test/index.md)（SWS_CoreTest）、[Overview of Functional Safety Measures in AUTOSAR（AUTOSAR 功能安全措施概览）](cp/R23-11/safety/functional_safety_measures/index.md)（AUTOSAR_CP_EXP_FunctionalSafetyMeasures）、[Hardware Test Management startup shutdown（硬件测试管理启动和关闭）](cp/R23-11/system_services/hw_test_manager/index.md)（AUTOSAR_CP_SWS_HWTestManager）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **Bit Position**
@@ -961,7 +961,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **BSW**
 > 基础软件（**Basic Software**）
 >
-> 来源：[AUTOSAR Watchdog Manager（看门狗管理器）](cp/R23-11/safety/watchdog_manager/index.md)（SWS_WatchdogManager）、[AUTOSAR Memory Mapping（AUTOSAR 内存映射）](cp/R23-11/memory/memory_mapping/index.md)（AUTOSAR_CP_SWS_MemoryMapping）、[AUTOSAR GPT Driver（通用定时器驱动）](cp/R23-11/mcal/gpt_driver/index.md)（SWS_GPTDriver）、[AUTOSAR I/O Hardware Abstraction（I/O 硬件抽象）](cp/R23-11/io/iohwab/index.md)（SWS_IOHardwareAbstraction）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）、[AUTOSAR PduR (PDU Router)](cp/R23-11/communication/pdu_router/index.md)（AUTOSAR_CP_SWS_PduR）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR EthSM（以太网状态管理器）](cp/R23-11/communication/ethsm/index.md)（AUTOSAR_CP_SWS_EthernetStateManager）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[AUTOSAR TTCAN Driver（TTCAN 驱动程序）](cp/R23-11/communication/ttcan_driver/index.md)（AUTOSAR_CP_SWS_TTCANDriver）、[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[AUTOSAR Chinese V2X Network（中国V2X网络）](cp/R23-11/communication/chinesev2x_net/index.md)（AUTOSAR_CP_SWS_ChineseV2XNetwork）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）、[AUTOSAR V2X Facilities（V2X设施层）](cp/R23-11/communication/v2x_facilities/index.md)（AUTOSAR_CP_SWS_V2XFacilities）、[AUTOSAR V2X Management（V2X管理）](cp/R23-11/communication/v2x_mgmt/index.md)（AUTOSAR_CP_SWS_V2XManagement）
+> 来源：[AUTOSAR Watchdog Manager（看门狗管理器）](cp/R23-11/safety/watchdog_manager/index.md)（SWS_WatchdogManager）、[AUTOSAR Memory Mapping（AUTOSAR 内存映射）](cp/R23-11/memory/memory_mapping/index.md)（AUTOSAR_CP_SWS_MemoryMapping）、[AUTOSAR GPT Driver（通用定时器驱动）](cp/R23-11/mcal/gpt_driver/index.md)（SWS_GPTDriver）、[AUTOSAR I/O Hardware Abstraction（I/O 硬件抽象）](cp/R23-11/io/iohwab/index.md)（SWS_IOHardwareAbstraction）、[AUTOSAR UdpNm (UDP Network Management)](cp/R23-11/communication/udp_network_management/index.md)（AUTOSAR_CP_SWS_UDPNetworkManagement）、[AUTOSAR PduR (PDU Router)](cp/R23-11/communication/pdu_router/index.md)（AUTOSAR_CP_SWS_PduR）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR EthSM（以太网状态管理器）](cp/R23-11/communication/ethsm/index.md)（AUTOSAR_CP_SWS_EthernetStateManager）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[AUTOSAR TTCAN Driver（TTCAN 驱动程序）](cp/R23-11/communication/ttcan_driver/index.md)（AUTOSAR_CP_SWS_TTCANDriver）、[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[AUTOSAR Chinese V2X Network（中国V2X网络）](cp/R23-11/communication/chinesev2x_net/index.md)（AUTOSAR_CP_SWS_ChineseV2XNetwork）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）、[AUTOSAR V2X Facilities（V2X设施层）](cp/R23-11/communication/v2x_facilities/index.md)（AUTOSAR_CP_SWS_V2XFacilities）、[AUTOSAR V2X Management（V2X管理）](cp/R23-11/communication/v2x_mgmt/index.md)（AUTOSAR_CP_SWS_V2XManagement）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **BSW driver**
@@ -2770,7 +2770,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **ECU**
 > 电子控制单元（**Electronic Control Unit**）
 >
-> 来源：[AUTOSAR GPT Driver（通用定时器驱动）](cp/R23-11/mcal/gpt_driver/index.md)（SWS_GPTDriver）、[AUTOSAR I/O Hardware Abstraction（I/O 硬件抽象）](cp/R23-11/io/iohwab/index.md)（SWS_IOHardwareAbstraction）、[AUTOSAR SD（服务发现）](cp/R23-11/communication/service_discovery/index.md)（AUTOSAR_CP_SWS_ServiceDiscovery）、[AUTOSAR TcpIp（TCP/IP协议栈）](cp/R23-11/communication/tcpip/index.md)（AUTOSAR_CP_SWS_TcpIp）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[AUTOSAR LinTrcv（LIN 收发器驱动程序）](cp/R23-11/communication/lintrcv/index.md)（AUTOSAR_CP_SWS_LINTransceiverDriver）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）
+> 来源：[AUTOSAR GPT Driver（通用定时器驱动）](cp/R23-11/mcal/gpt_driver/index.md)（SWS_GPTDriver）、[AUTOSAR I/O Hardware Abstraction（I/O 硬件抽象）](cp/R23-11/io/iohwab/index.md)（SWS_IOHardwareAbstraction）、[AUTOSAR SD（服务发现）](cp/R23-11/communication/service_discovery/index.md)（AUTOSAR_CP_SWS_ServiceDiscovery）、[AUTOSAR TcpIp（TCP/IP协议栈）](cp/R23-11/communication/tcpip/index.md)（AUTOSAR_CP_SWS_TcpIp）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[AUTOSAR LinTrcv（LIN 收发器驱动程序）](cp/R23-11/communication/lintrcv/index.md)（AUTOSAR_CP_SWS_LINTransceiverDriver）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **ECU Abstraction Layer**
@@ -2848,7 +2848,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **EcuM**
 > **ECU** 状态管理器（**ECU State Manager**）
 >
-> 来源：[AUTOSAR Watchdog Manager（看门狗管理器）](cp/R23-11/safety/watchdog_manager/index.md)（SWS_WatchdogManager）、[AUTOSAR CAN Transceiver Driver](cp/R23-11/communication/can_transceiver_driver/index.md)（AUTOSAR_CP_SWS_CANTransceiverDriver）、[AUTOSAR Ethernet Switch Driver（以太网交换机驱动程序）](cp/R23-11/communication/ethernet_switch_driver/index.md)（AUTOSAR_CP_SWS_EthernetSwitchDriver）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR Nm（网络管理接口）](cp/R23-11/communication/nm/index.md)（AUTOSAR_CP_SWS_NetworkManagementInterface）、[AUTOSAR EthSM（以太网状态管理器）](cp/R23-11/communication/ethsm/index.md)（AUTOSAR_CP_SWS_EthernetStateManager）、[AUTOSAR LinTrcv（LIN 收发器驱动程序）](cp/R23-11/communication/lintrcv/index.md)（AUTOSAR_CP_SWS_LINTransceiverDriver）、[AUTOSAR TTCAN Interface（TTCAN 接口）](cp/R23-11/communication/ttcan_interface/index.md)（AUTOSAR_CP_SWS_TTCANInterface）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[AUTOSAR Chinese V2X Message（中国V2X消息）](cp/R23-11/communication/chinesev2x_msg/index.md)（AUTOSAR_CP_SWS_ChineseV2XMessage）、[AUTOSAR Chinese V2X Network（中国V2X网络）](cp/R23-11/communication/chinesev2x_net/index.md)（AUTOSAR_CP_SWS_ChineseV2XNetwork）、[AUTOSAR Chinese V2X Security（中国V2X安全）](cp/R23-11/communication/chinesev2x_sec/index.md)（AUTOSAR_CP_SWS_ChineseV2XSecurity）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）、[AUTOSAR V2X Facilities（V2X设施层）](cp/R23-11/communication/v2x_facilities/index.md)（AUTOSAR_CP_SWS_V2XFacilities）、[AUTOSAR V2X Management（V2X管理）](cp/R23-11/communication/v2x_mgmt/index.md)（AUTOSAR_CP_SWS_V2XManagement）
+> 来源：[AUTOSAR Watchdog Manager（看门狗管理器）](cp/R23-11/safety/watchdog_manager/index.md)（SWS_WatchdogManager）、[AUTOSAR CAN Transceiver Driver](cp/R23-11/communication/can_transceiver_driver/index.md)（AUTOSAR_CP_SWS_CANTransceiverDriver）、[AUTOSAR Ethernet Switch Driver（以太网交换机驱动程序）](cp/R23-11/communication/ethernet_switch_driver/index.md)（AUTOSAR_CP_SWS_EthernetSwitchDriver）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR Nm（网络管理接口）](cp/R23-11/communication/nm/index.md)（AUTOSAR_CP_SWS_NetworkManagementInterface）、[AUTOSAR EthSM（以太网状态管理器）](cp/R23-11/communication/ethsm/index.md)（AUTOSAR_CP_SWS_EthernetStateManager）、[AUTOSAR LinTrcv（LIN 收发器驱动程序）](cp/R23-11/communication/lintrcv/index.md)（AUTOSAR_CP_SWS_LINTransceiverDriver）、[AUTOSAR TTCAN Interface（TTCAN 接口）](cp/R23-11/communication/ttcan_interface/index.md)（AUTOSAR_CP_SWS_TTCANInterface）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[AUTOSAR Chinese V2X Message（中国V2X消息）](cp/R23-11/communication/chinesev2x_msg/index.md)（AUTOSAR_CP_SWS_ChineseV2XMessage）、[AUTOSAR Chinese V2X Network（中国V2X网络）](cp/R23-11/communication/chinesev2x_net/index.md)（AUTOSAR_CP_SWS_ChineseV2XNetwork）、[AUTOSAR Chinese V2X Security（中国V2X安全）](cp/R23-11/communication/chinesev2x_sec/index.md)（AUTOSAR_CP_SWS_ChineseV2XSecurity）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）、[AUTOSAR V2X Facilities（V2X设施层）](cp/R23-11/communication/v2x_facilities/index.md)（AUTOSAR_CP_SWS_V2XFacilities）、[AUTOSAR V2X Management（V2X管理）](cp/R23-11/communication/v2x_mgmt/index.md)（AUTOSAR_CP_SWS_V2XManagement）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **EcuR**
@@ -4241,6 +4241,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Overview of Functional Safety Measures in AUTOSAR（AUTOSAR 功能安全措施概览）](cp/R23-11/safety/functional_safety_measures/index.md)（AUTOSAR_CP_EXP_FunctionalSafetyMeasures）
 {: .glossary-source}
 
+**HTMSS**
+> 硬件测试管理启动和关闭（**Hardware Test Management startup shutdown**）
+>
+> 来源：[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
+{: .glossary-source}
+
 **HTTP**
 > 超文本传输协议（**HyperText Transfer Protocol**）。
 >
@@ -5483,7 +5489,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **MCU**
 > 微控制器单元（**Microcontroller Unit**）
 >
-> 来源：[AUTOSAR Watchdog Manager（看门狗管理器）](cp/R23-11/safety/watchdog_manager/index.md)（SWS_WatchdogManager）、[AUTOSAR ADC Driver（模数转换器驱动）](cp/R23-11/io/adc_driver/index.md)（SWS_ADCDriver）、[AUTOSAR MCU Driver（微控制器单元驱动）](cp/R23-11/mcal/mcu_driver/index.md)（SWS_MCUDriver）、[AUTOSAR GPT Driver（通用定时器驱动）](cp/R23-11/mcal/gpt_driver/index.md)（SWS_GPTDriver）、[AUTOSAR CoreTest（内核测试）](cp/R23-11/mcal/core_test/index.md)（SWS_CoreTest）、[AUTOSAR Diagnostic Communication Manager（诊断通信管理器）](cp/R23-11/diagnostics/diagnostic_communication_manager/index.md)（AUTOSAR_CP_SWS_DiagnosticCommunicationManager）
+> 来源：[AUTOSAR Watchdog Manager（看门狗管理器）](cp/R23-11/safety/watchdog_manager/index.md)（SWS_WatchdogManager）、[AUTOSAR ADC Driver（模数转换器驱动）](cp/R23-11/io/adc_driver/index.md)（SWS_ADCDriver）、[AUTOSAR MCU Driver（微控制器单元驱动）](cp/R23-11/mcal/mcu_driver/index.md)（SWS_MCUDriver）、[AUTOSAR GPT Driver（通用定时器驱动）](cp/R23-11/mcal/gpt_driver/index.md)（SWS_GPTDriver）、[AUTOSAR CoreTest（内核测试）](cp/R23-11/mcal/core_test/index.md)（SWS_CoreTest）、[AUTOSAR Diagnostic Communication Manager（诊断通信管理器）](cp/R23-11/diagnostics/diagnostic_communication_manager/index.md)（AUTOSAR_CP_SWS_DiagnosticCommunicationManager）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **MDIO**
@@ -5827,7 +5833,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **MSTP（Microcontroller Specific Test Package）**
 > 微控制器特定测试包（**Microcontroller Specific Test Package**）
 >
-> 来源：[Overview of Functional Safety Measures in AUTOSAR（AUTOSAR 功能安全措施概览）](cp/R23-11/safety/functional_safety_measures/index.md)（AUTOSAR_CP_EXP_FunctionalSafetyMeasures）、[Hardware Test Management startup shutdown（硬件测试管理启动和关闭）](cp/R23-11/system_services/hw_test_manager/index.md)（AUTOSAR_CP_SWS_HWTestManager）
+> 来源：[Overview of Functional Safety Measures in AUTOSAR（AUTOSAR 功能安全措施概览）](cp/R23-11/safety/functional_safety_measures/index.md)（AUTOSAR_CP_EXP_FunctionalSafetyMeasures）、[Hardware Test Management startup shutdown（硬件测试管理启动和关闭）](cp/R23-11/system_services/hw_test_manager/index.md)（AUTOSAR_CP_SWS_HWTestManager）、[Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](cp/R25-11/system_services/rs_hw_test_manager/index.md)（AUTOSAR_CP_RS_HWTestManager）
 {: .glossary-source}
 
 **MTU**
