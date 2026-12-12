@@ -330,8 +330,8 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-12: user confirmed — "好的，一起提交并追加到 PR #436"；偏差 ①②③ 按现稿接受)
+  - [x] Step 6 — TODO.md row + commit (2026-12-12: commit d75f51f3 on feature/r25-11-only-docs, appended to the open PR #436 (Closes #435))
 
 - [ ] cp_rs_i2c_driver (AUTOSAR_CP_RS_I2CDriver · Communication · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
   - Note: Requirements on I2C Driver（I2C 驱动程序需求）; source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_RS_I2CDriver.md` — 346 lines（源文档位于 Communication 分类，而非 IO；站点分区按源分类镜像）；无 bundled PDF（本批唯一没有 PDF 兄弟文件的一篇，转换器缺陷按字段语义手工合并）
@@ -344,5 +344,5 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-12: user confirmed — "好的，一起提交并追加到 PR #436"；偏差 ①②③ 按现稿接受)
+  - [x] Step 6 — TODO.md row + commit (2026-12-12: commit d75f51f3 on feature/r25-11-only-docs, appended to the open PR #436 (Closes #435))
