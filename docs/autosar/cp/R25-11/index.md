@@ -2,13 +2,14 @@
 title: "R25-11"
 ---
 
-本页面收录从 **AUTOSAR** 发布版本 **R25-11** 翻译的经典平台（**Classic Platform**，**CP**）文档。该版本目前收录通信相关的转换器与协议模块，以及系统服务层的需求文档，其余模块随翻译进度逐步补充。
+本页面收录从 **AUTOSAR** 发布版本 **R25-11** 翻译的经典平台（**Classic Platform**，**CP**）文档。该版本目前收录通信相关的转换器与协议模块、系统服务层与输入输出层的需求文档，其余模块随翻译进度逐步补充。
 
 ## 分区
 
 * [API 清单](api/index.md) — 本版本已翻译文章的类型与函数索引
 * [通信](communication/index.md) — 通信相关的转换器与协议模块
 * [系统服务](system_services/index.md) — 系统服务层的模块与需求文档
+* [输入输出](io/index.md) — 输入输出相关的驱动模块与需求文档
 
 ## 文章
 
@@ -18,6 +19,7 @@ title: "R25-11"
 * [Requirements on Transformer（转换器需求）](communication/rs_transformer/index.md)
 * [Requirements on I2C Driver（I2C 驱动程序需求）](communication/rs_i2c_driver/index.md)
 * [Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](system_services/rs_hw_test_manager/index.md)
+* [Requirements on DIO Driver（DIO 驱动程序需求）](io/rs_dio_driver/index.md)
 
 ## 相关内容
 

@@ -904,6 +904,9 @@ nav:
         - 系统服务:
           - autosar/cp/R25-11/system_services/index.md
           - "RS-HwTestManager": autosar/cp/R25-11/system_services/rs_hw_test_manager/index.md
+        - 输入输出:
+          - autosar/cp/R25-11/io/index.md
+          - "RS-DIODriver": autosar/cp/R25-11/io/rs_dio_driver/index.md
     - Foundation（基础标准）:
       - autosar/foundation/index.md
       - "R23-11":

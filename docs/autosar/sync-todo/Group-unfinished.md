@@ -346,3 +346,17 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 4 — Phase B coverage map + fidelity
   - [x] Step 5 — User confirmation gate (2026-12-12: user confirmed — "好的，一起提交并追加到 PR #436"；偏差 ①②③ 按现稿接受)
   - [x] Step 6 — TODO.md row + commit (2026-12-12: commit d75f51f3 on feature/r25-11-only-docs, appended to the open PR #436 (Closes #435))
+
+- [ ] cp_rs_dio_driver (AUTOSAR_CP_RS_DIODriver · IO · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note: Requirements on DIO Driver（DIO 驱动程序需求）; source `Classic_Platform/Releases/R25-11/IO/AUTOSAR_CP_RS_DIODriver.md` — 357 lines；无 bundled PDF（转换器缺陷手工合并）
+  - Note: related site content: `cp/R23-11/io/dio_driver/`（SWS DIO 驱动）、`cp/R25-11/io/`（本次新建的 R25-11 输入输出分区）、`cp/R23-11/io/port_driver/`（本文档引用的 RS_PortDriver 对应模块）— 跨链接候选
+  - Note: Step 1（2026-12-12）— 章节：ch.1 文档范围 + **未编号 Constraints 小节**、ch.2 所用约定（2.1 文档约定、2.2 需求编写指南含 MUST/SHALL 七个关键词释义、2.3 需求结构）、ch.3 缩略语（表 3.1，**14 行**：CS/EOL/MAL/Master/Slave/NMI/PLL/RX/SPAL/SFR/WP/STD/REQ/UNINIT）、ch.4 需求规格（4.1 功能概述 2 段 + 表达表 3 行、4.2 功能需求 4.2.1 配置和初始化 1 条 + 4.2.2 正常运行 8 条、4.3 非功能需求 1 条，共 10 条）、ch.5 参考文献 3 条、附录 A（A.1 R24-11 全 none、A.2 R25-11 全 none——源顺序如此）。图：16 个 image 引用全部为装饰元素，**无内容插图**。转换器缺陷：SRS_Dio_12900 卡片被分页符拆成两段
+  - Note: Step 2（2026-12-12）— 目标 `cp/R25-11/io/rs_dio_driver/`（新建 R25-11 输入输出分区 landing `io/index.md`）；全篇翻译（源 ch.1–5 + 附录 A → §1–§5 + §A）。需求项 ID 丢弃（标题译中文），组内编号 4.2.1.1 / 4.2.2.1–4.2.2.8 / 4.3.1；卡片字段按源顺序：描述 / 理由 / 用例 / 依赖项 / 支撑材料；[SRS_Dio_12352] 依赖改写为 §4.2.2.8 链接（7 张卡片）；源未编号「Constraints」收为 §1.1；4.2.1 导语中的 [SRS_Port_12001] 为源文内联跨文档 ID，按内联 ID 例外保留并链接 [3]；ch.3 改为粗体术语 + 引用块（14 行，行序同源表）；§5 改为带 `ref-n` 锚点的注册表（3 条，正文 3 处 `[n]` 可跳转）；4.1 表达表转为 GFM；附录 A 全为「无」，无表
+  - Note: Step 3（2026-12-12）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 444 targets、AUTOSAR 281 pages、42 landings、0 broken）；check_heading_lang OK；`^# ` / `\<` / `{DRAFT}` 均 0；需求 ID 仅 front-matter 注释外的内联 [SRS_Port_12001] 1 处（sanctioned）；ch.3 表格行 0、术语行 14（= 源表 14 行）；构建产物内部链接全部可解析；`--apply` 0 变更（幂等）；glossary.md 未改动（CS/EOL/MAL/Master/Slave/NMI/PLL/RX/SPAL/SFR/WP/STD/REQ/UNINIT 与既有 IO 文章用词一致，本批收尾统一决定是否补录）
+  - Note: Step 4（2026-12-12）— 覆盖：源 ch.1→§1、Constraints→§1.1、ch.2/2.1/2.2/2.3→§2/§2.1/§2.2/§2.3、ch.3→§3（14 行）、ch.4/4.1→§4/§4.1（表达表 3 行）、4.2.1→§4.2.1（1 条）、4.2.2→§4.2.2（8 条）、4.3→§4.3（1 条）、ch.5→§5（3 条）、附录 A/A.1–A.2 及其 A.x.1–A.x.3→§A 全镜像。省略项：封面元数据表、变更记录表、免责声明、目录表（EXP/RS 流程）、16 个装饰图。偏差（请用户复核）：① 源未编号「Constraints」小节收为 §1.1（源文档在 ch.1 后另起标题，PDF 中亦是独立小节）；② 附录保持源顺序 A.1=R24-11、A.2=R25-11（与 Transformer 的 A.1=R25-11 相反，源文档如此）；③ 新建 `cp/R25-11/io/` 分区（源分类为 IO，与 R23-11 一致），而其同级 I2C Driver 源自 Communication 分类 —— 两篇的分区归属不一致属源分类差异，若希望 I2C 也归入输入输出请指示
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
