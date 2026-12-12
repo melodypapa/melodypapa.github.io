@@ -15,6 +15,8 @@ title: "R25-11"
 * [Data Distribution Service Transformer（数据分发服务转换器）](communication/data_distribution_service_transformer/index.md)
 * [Data Distribution Service for Classic Platform（经典平台数据分发服务）](communication/data_distribution/index.md)
 * [AUTOSAR SomeIpXf（SOME/IP转换器）](communication/someip_transformer/index.md)
+* [Requirements on Transformer（转换器需求）](communication/rs_transformer/index.md)
+* [Requirements on I2C Driver（I2C 驱动程序需求）](communication/rs_i2c_driver/index.md)
 * [Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](system_services/rs_hw_test_manager/index.md)
 
 ## 相关内容

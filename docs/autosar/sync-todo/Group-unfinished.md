@@ -318,3 +318,31 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 4 — Phase B coverage map + fidelity
   - [x] Step 5 — User confirmation gate (2026-12-11: user confirmed — "好的，提交并创建 PR"；偏差 ①②③ 按现稿接受，obsolete 提示保留)
   - [x] Step 6 — TODO.md row + commit (2026-12-11: commit be78f2da on feature/r25-11-only-docs, appended to the open PR #436 (Closes #435))
+
+- [ ] cp_rs_transformer (AUTOSAR_CP_RS_Transformer · Communication · R25-11 markdown + bundled PDF · ❌ new article · 📖 skeleton-exempt)
+  - Note: Requirements on Transformer（转换器需求）; source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_RS_Transformer.md` — 444 lines; PDF sibling `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_RS_Transformer.pdf`（18 页）用于修补转换器打散/压缩的单元格
+  - Note: related site content: `cp/R25-11/communication/someip_transformer/`（SWS SOME/IP 转换器）、`cp/R23-11/communication/com_based_transformer/`（ComXf）、`cp/R23-11/communication/e2e_transformer/`（E2EXf）、`cp/R25-11/communication/data_distribution_service_transformer/`（DdsXf）— 本篇是这些模块转换器需求的通用规范，跨链接候选
+  - Note: Step 1（2026-12-12）— 章节：ch.1 文档范围（1.1 文档约定，TPS_STDT_00078/00053）、ch.2 缩略语（明示「无术语表之外的缩略语」，非占位）、ch.3 需求（3.1 通用需求 11 条 + 导语 5 段、3.2 SOME/IP 转换器需求 6 条 + 导语与 5 条动机、3.3 基于 COM 的转换器需求 2 条 + 导语、3.4 DDS 转换器需求 2 条 + 导语）、ch.4 参考文献 5 条、附录 A（A.1/A.1.1–A.1.3、A.2/A.2.1–A.2.3、A.3/A.3.1–A.3.3）。无需求追溯章；3.1.9–3.1.11 的 Supporting Material 为源文档占位式表述 "Further Supporting Material"。图：19 个 image 引用全部为 322×33 左右的页眉/页脚装饰与徽标，**无内容插图**。转换器缺陷：00002/00006/00008/00009/00010/00011/00202 卡片错列串行，00001/00004 的 Use Case 被压缩为半句；另 00011 卡片被分页符（▽/△）拆成两段
+  - Note: Step 2（2026-12-12）— 目标 `cp/R25-11/communication/rs_transformer/`；全篇翻译（源 ch.1–4 + 附录 A → §1–§4 + §A，源编号原样镜像）。需求项 ID 丢弃（标题译中文），同一组内按源文档出现顺序编号为 3.1.1–3.1.11 / 3.2.1–3.2.6 / 3.3.1–3.3.2 / 3.4.1–3.4.2；卡片字段按源顺序：描述 / 理由 / 依赖项 / 用例 / 支撑材料；项间依赖改写为章节链接（00002/00004/00006→3.1.1；00010/00011→3.1.9）。00001/00004 的用例按 PDF 补全（序列化 + 校验和两条、错误中止 + 不中止通知两条），00006/00008/00009/00010/00011/00202 按 PDF 第 8–14 页恢复；§4 参考文献改为 5 条带 `ref-n` 锚点的注册表，正文 `[n]` 全部可跳转；附录 A.1.1 按 ID 省略决议只留「标题」列（2 行），其余小节 none → 无
+  - Note: Step 3（2026-12-12）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 441 targets、AUTOSAR 278 pages、41 landings、0 broken）；check_heading_lang OK；`^# ` / `\<` / `{DRAFT}` 均 0；需求 ID 仅 front-matter 注释内的规则说明 1 处；构建产物内 47 个内部链接全部可解析（含 `#311-…`、`#319-…`、`#ref-1..5`、`#a11-…`）；link census：标识符提及 0、章引用 0、`[n]` 引用 8/8 已链（5 条 UNRESOLVED 为注册表行自身，工具已知行为）、参见/参考行 2（report-only）、跨文章模块提及 0；`--apply` 0 变更（幂等）；`gen_api_list` 与 `check_api_sync` 不适用（RS，无 API 章）；glossary.md 未改动（源 ch.2 明示无术语表之外条目，全篇未引入新术语）
+  - Note: Step 4（2026-12-12）— 覆盖：源 ch.1/1.1→§1/§1.1、ch.2→§2、ch.3/3.1–3.4→§3/§3.1–§3.4（19 条需求卡片逐条对应，3.1 导语 5 段与 3.2 的 5 条动机逐条对应）、ch.4→§4（5 条）、附录 A/A.1–A.3 及其 A.x.1–A.x.3→§A 全镜像；表 A.1 两行。省略项：封面元数据表、文档变更记录表、免责声明、目录表（EXP/RS 流程）、19 个装饰图。偏差（请用户复核）：① A.1 标题在源文档（markdown 与 PDF）中写作「依据 AUTOSAR 版本 R24-11」而 A.1.1–A.1.3 均为 R25-11（源文档笔误）——2026-12-12 按用户决定更正为 R25-11，并在 front-matter 注释记录；② 3.1.9–3.1.11 的「支撑材料」源文档只有占位式 "Further Supporting Material"——2026-12-12 按用户决定以 `-` 表示（占位规则）；③ ch.2 的「无缩略语」句属实质陈述而非 `None.` 占位，保留小节
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
+
+- [ ] cp_rs_i2c_driver (AUTOSAR_CP_RS_I2CDriver · Communication · R25-11 markdown · ❌ new article · 📖 skeleton-exempt)
+  - Note: Requirements on I2C Driver（I2C 驱动程序需求）; source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_RS_I2CDriver.md` — 346 lines（源文档位于 Communication 分类，而非 IO；站点分区按源分类镜像）；无 bundled PDF（本批唯一没有 PDF 兄弟文件的一篇，转换器缺陷按字段语义手工合并）
+  - Note: related site content: `cp/R23-11/io/adc_driver/`、`cp/R23-11/io/dio_driver/`、`cp/R23-11/io/icu_driver/`、`cp/R23-11/io/port_driver/`（同族 IO 驱动模块 SWS）、`cp/R25-11/communication/rs_transformer/`（同批新文章）— 跨链接候选
+  - Note: Step 1（2026-12-12）— 章节：ch.1 文档范围（一句）、ch.2 所用约定（2.1 文档约定 TPS_STDT_00078/00053、2.2 需求编写指南：功能/非功能需求分组清单）、ch.3 缩略语（表 3.1，11 行：Controller/Rx/SCL/SDA/Target/TX/Sequence/Job/Request Queue/active request/pending request）、ch.4 需求规格（4.1 功能概述 4.1.1–4.1.3；4.2 功能需求 4.2.1 外部标准 1 条、4.2.2 初始化 **空节**、4.2.3 配置 1 条、4.2.4 正常运行 9 条，共 11 条）、ch.5 参考文献 2 条、附录 A（A.1 R25-11 全 none、A.2 R24-11 新增 11 条）。图：13 个 image 引用全部为 322×33 左右的装饰元素，**无内容插图**。转换器缺陷：00016/00006/00008 卡片被分页符拆成两段；源文档笔误 configuratiopn / Multi Controler / tranmission / "Length if the transmission" / "sequence s"
+  - Note: Step 2（2026-12-12）— 目标 `cp/R25-11/communication/rs_i2c_driver/`；全篇翻译（源 ch.1–5 + 附录 A → §1–§5 + §A）。需求项 ID 丢弃（标题译中文），组内按源文档出现顺序编号 4.2.1.1 / 4.2.2.1 / 4.2.3.1–4.2.3.9；卡片字段按源顺序：描述 / 理由 / 用例 / 依赖项 / 支撑材料（附加信息并入描述）；**源 4.2.2「初始化」为空节，按占位小节规则省略，其后两节前移**（源 4.2.3 配置→§4.2.2、源 4.2.4 正常运行→§4.2.3），已在 front-matter 注释记录；ch.3 改为粗体术语 + 引用块（11 行，行序与源表一致，Controller/Target 的 "Formerly known as Master/Slave" 保留）；§5 改为带 `ref-n` 锚点的注册表（正文 2 处 `[n]` 可跳转）；附录 A.2.1 按 ID 省略决议只留「标题」列（11 行）
+  - Note: Step 3（2026-12-12）— strict build exit 0 / 0 WARNING；check_indexes OK（nav 442 targets、AUTOSAR 279 pages、41 landings、0 broken）；check_heading_lang OK；`^# ` / `\<` / `{DRAFT}` 均 0；需求 ID 仅 front-matter 注释 2 处；ch.3 切片表格行 0、术语行 11（= 源表 11 行）；构建产物内部链接全部可解析；`--apply` 0 变更（幂等）；`gen_api_list` 与 `check_api_sync` 不适用（RS，无 API 章）；glossary.md 未改动——本批暂不加 I2C 相关条目（Controller/Target/Job/Sequence 均为 RS 术语且与既有 IO 驱动文章用词可能冲突，留待批量收尾统一决定）
+  - Note: Step 4（2026-12-12）— 覆盖：源 ch.1→§1、ch.2/2.1/2.2→§2/§2.1/§2.2、ch.3→§3（11 行）、ch.4/4.1/4.1.1–4.1.3→§4/§4.1/§4.1.1–§4.1.3、4.2 各组→§4.2.1–§4.2.3（11 条卡片）、ch.5→§5（2 条）、附录 A/A.1–A.2 及其 A.x.1–A.x.3→§A 全镜像；表 A.1 十一行逐行对应。省略项：封面元数据表、变更记录表、免责声明、目录表（EXP/RS 流程）、13 个装饰图、源 4.2.2 空节。偏差（请用户复核）：① 源 4.2.2「初始化」为空节，已省略并把 4.2.3/4.2.4 前移为 §4.2.2/§4.2.3（若希望保留空标题请指示）；② 附录表号沿用「表A.1」（本篇仅一张表）；③ 未向 glossary 增加 Controller/Target/Job/Sequence 等术语，留给批量收尾统一处理
+  - [x] Step 1 — Source resolution + gap analysis
+  - [x] Step 2 — In-place translation/completion
+  - [x] Step 3 — Phase A mechanical checks
+  - [x] Step 4 — Phase B coverage map + fidelity
+  - [ ] Step 5 — User confirmation gate
+  - [ ] Step 6 — TODO.md row + commit
