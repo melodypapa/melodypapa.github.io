@@ -358,5 +358,5 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit
+  - [x] Step 5 — User confirmation gate (2026-12-12: user confirmed — "好的，提交并追加到 PR #436"；偏差 ①②③ 按现稿接受)
+  - [x] Step 6 — TODO.md row + commit (2026-12-12: commit 53ec6d96 on feature/r25-11-only-docs, appended to the open PR #436 (Closes #435))
