@@ -899,6 +899,14 @@ nav:
           - "DdsXf": autosar/cp/R25-11/communication/data_distribution_service_transformer/index.md
           - "Dds": autosar/cp/R25-11/communication/data_distribution/index.md
           - "SOME/IP Xf": autosar/cp/R25-11/communication/someip_transformer/index.md
+          - "RS-Transformer": autosar/cp/R25-11/communication/rs_transformer/index.md
+          - "RS-I2CDriver": autosar/cp/R25-11/communication/rs_i2c_driver/index.md
+        - 系统服务:
+          - autosar/cp/R25-11/system_services/index.md
+          - "RS-HwTestManager": autosar/cp/R25-11/system_services/rs_hw_test_manager/index.md
+        - 输入输出:
+          - autosar/cp/R25-11/io/index.md
+          - "RS-DIODriver": autosar/cp/R25-11/io/rs_dio_driver/index.md
     - Foundation（基础标准）:
       - autosar/foundation/index.md
       - "R23-11":
@@ -977,11 +985,15 @@ nav:
           - "Timing Analysis": autosar/foundation/R23-11/system_services/tr_timing_analysis/index.md
       - "R25-11":
         - autosar/foundation/R25-11/index.md
+        - 通信管理:
+          - autosar/foundation/R25-11/communication_management/index.md
+          - "QoS": autosar/foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md
         - 协议:
           - autosar/foundation/R25-11/protocols/index.md
           - "DDS-SD": autosar/foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md
           - "DDS-Comm": autosar/foundation/R25-11/protocols/prs_dds_communication_protocol/index.md
           - "RS-DDS": autosar/foundation/R25-11/protocols/rs_data_distribution_service/index.md
+          - "RS-VDP": autosar/foundation/R25-11/protocols/rs_vdp/index.md
   - EB Tresos:
     - eb_tresos/index.md
     - Guided Configuration: eb_tresos/guided_configuration/index.md
