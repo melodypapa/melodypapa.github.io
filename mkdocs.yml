@@ -549,6 +549,7 @@ nav:
     - 读书:
       - entertainment/books/index.md
       - "亦舒《人淡如菊》": entertainment/books/ren-dan-ru-ju/index.md
+      - "亦舒《喜宝》": entertainment/books/xi-bao/index.md
       - "从弗洛伊德到百忧解：梅斯莫": entertainment/books/mesmer/index.md
   - ARM Cortex:
     - cortex/index.md
