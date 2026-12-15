@@ -26,3 +26,14 @@ title: "AUTOSAR API 函数清单（按模块）"
 | 函数 | 简述 |
 |---|---|
 | [**DdsXf_GetVersionInfo**](../communication/data_distribution_service_transformer/index.md#7311-ddsxf_getversioninfo) | — |
+
+## Specification of MSFLibrary（内存标准函数库规范）（4）
+
+来源：[Specification of MSFLibrary（内存标准函数库规范）](../libraries/msf_library/index.md) · SWS_MSFLibrary
+
+| 函数 | 简述 |
+|---|---|
+| [**Msf_GetVersionInfo**](../libraries/msf_library/index.md#771-msf_getversioninfo) | 返回本库的版本信息。 |
+| [**Msf_MemCopy**](../libraries/msf_library/index.md#7311-msf_memcopy) | 将 NrOfBytes 个字节的值从源 Src 所指向的位置直接复制到目标 Dest 所指向的内存块。 |
+| [**Msf_MemCopyAligned_u32**](../libraries/msf_library/index.md#7321-msf_memcopyaligned_u32) | 将源指针 Src 所指位置起的 NrOfElements 个 32 位字的值直接复制到目标指针 Dest 所指的内存块。 |
+| [**Msf_MemMove**](../libraries/msf_library/index.md#7331-msf_memmove) | 将 NrOfBytes 个字节的值从源指针 Src 所指向的位置直接复制到目标 Dest 所指向的内存块。 |

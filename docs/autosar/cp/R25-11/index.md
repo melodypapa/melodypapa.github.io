@@ -2,7 +2,7 @@
 title: "R25-11"
 ---
 
-本页面收录从 **AUTOSAR** 发布版本 **R25-11** 翻译的经典平台（**Classic Platform**，**CP**）文档。该版本目前收录通信相关的转换器与协议模块、系统服务层与输入输出层的需求文档，其余模块随翻译进度逐步补充。
+本页面收录从 **AUTOSAR** 发布版本 **R25-11** 翻译的经典平台（**Classic Platform**，**CP**）文档。该版本目前收录通信相关的转换器与协议模块、系统服务层与输入输出层的需求文档，以及内存标准函数库规范，其余模块随翻译进度逐步补充。
 
 ## 分区
 
@@ -10,6 +10,7 @@ title: "R25-11"
 * [通信](communication/index.md) — 通信相关的转换器与协议模块
 * [系统服务](system_services/index.md) — 系统服务层的模块与需求文档
 * [输入输出](io/index.md) — 输入输出相关的驱动模块与需求文档
+* [库](libraries/index.md) — 内存操作、数学、CRC 等库规范
 
 ## 文章
 
@@ -21,6 +22,7 @@ title: "R25-11"
 * [Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](system_services/rs_hw_test_manager/index.md)
 * [Requirements on DIO Driver（DIO 驱动程序需求）](io/rs_dio_driver/index.md)
 * [Requirements on ICU Driver（ICU 驱动程序需求）](io/rs_icu_driver/index.md)
+* [Specification of MSFLibrary（内存标准函数库规范）](libraries/msf_library/index.md)
 
 ## 相关内容
 
