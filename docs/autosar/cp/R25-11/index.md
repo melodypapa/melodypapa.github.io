@@ -20,6 +20,7 @@ title: "R25-11"
 * [Requirements on I2C Driver（I2C 驱动程序需求）](communication/rs_i2c_driver/index.md)
 * [Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](system_services/rs_hw_test_manager/index.md)
 * [Requirements on DIO Driver（DIO 驱动程序需求）](io/rs_dio_driver/index.md)
+* [Requirements on ICU Driver（ICU 驱动程序需求）](io/rs_icu_driver/index.md)
 
 ## 相关内容
 
