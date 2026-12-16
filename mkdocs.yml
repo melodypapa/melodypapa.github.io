@@ -910,6 +910,7 @@ nav:
         - 输入输出:
           - autosar/cp/R25-11/io/index.md
           - "RS-DIODriver": autosar/cp/R25-11/io/rs_dio_driver/index.md
+          - "RS-ICUDriver": autosar/cp/R25-11/io/rs_icu_driver/index.md
     - Foundation（基础标准）:
       - autosar/foundation/index.md
       - "R23-11":
