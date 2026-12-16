@@ -372,8 +372,7 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 5 — User confirmation gate (2026-12-16: user confirmed — "先提交 ICU Driver，稍后处理 MSFLibrary"；偏差 ①②③ 按现稿接受)
   - [x] Step 6 — TODO.md row + commit (2026-12-16: commit b1a03f12 on feature/r25-11-icu-rs; issue #443, PR #444 (Closes #443))
 
-
-- [ ] cp_sws_i2c_driver (AUTOSAR_CP_SWS_I2CDriver · Communication · R25-11 markdown · ❌ new article · 🔧 Type A)
+- [x] cp_sws_i2c_driver (AUTOSAR_CP_SWS_I2CDriver · Communication · R25-11 markdown + bundled PDF · ❌ new article · 🔧 Type A)
   - Note: Specification of I2C Driver（I2C 驱动程序规范）; source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_I2CDriver.md` — 2322 lines; R24-11 initial release, R25-11 adds multimaster/retry/recovery, channel status and polling; bundled PDF `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_I2CDriver.pdf` (54 pages) used to resolve type order and table/page-break artifacts
   - Note: user decision 2026-12-16: translate the full CP SWS I2C Driver after completing MSFLibrary; this is distinct from `cp/R25-11/communication/rs_i2c_driver/` (RS requirements)
   - Note: target `cp/R25-11/communication/i2c_driver/` follows the source Communication taxonomy; related RS article stays in place; branch `feature/r25-11-i2c-sws` from current `origin/master`
@@ -388,7 +387,7 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
   - [x] Step 5 — User confirmation gate (2026-12-16: user confirmed — "好的，执行提交并更新 PR"；偏差 ①–⑨ 按现稿接受)
-  - [ ] Step 6 — TODO.md row + commit/PR
+  - [x] Step 6 — TODO.md row + commit/PR (2026-12-17: commit c6d7c89b on feature/r25-11-i2c-sws; issue #447, PR #448)
 
 - [x] cp_sws_msf_library (AUTOSAR_CP_SWS_MSFLibrary · Libraries · R25-11 markdown + bundled PDF · ❌ new article · 🔧 Type A)
   - Note: Specification of MSFLibrary（内存标准函数库规范）; source `Classic_Platform/Releases/R25-11/Libraries/AUTOSAR_CP_SWS_MSFLibrary.md` — 612 lines; PDF sibling `Classic_Platform/Releases/R25-11/Libraries/AUTOSAR_CP_SWS_MSFLibrary.pdf`（24 页）核对 8.3.4 被分页符与 8.6.1 表格碎片穿插的部分
