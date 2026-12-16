@@ -6,6 +6,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## A
 
+**active request**
+> 活动请求是正在进行的传输。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
 **A2L**
 > ASAM 2MC 语言文件的文件扩展名（**File Extension for an ASAM 2MC Language File**）。
 >
@@ -4267,6 +4273,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## I
 
+**I2C**
+> 集成电路间总线（**Inter-Integrated Circuit**）：一种用于连接控制器与目标设备的串行通信总线。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
 **61883_IIDC**
 > **IEC** 61883/**IIDC** 格式（**IEC 61883/IIDC format**），由 IEEE 1722 定义。
 >
@@ -6559,6 +6571,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## P
 
+**pending request**
+> 待处理请求是已排队的传输请求。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
 **PDP**
 > 参与者发现协议（**Participant Discovery Protocol**），**RTPS** 发现协议中规定参与者如何在网络中相互发现的协议。
 >
@@ -7452,6 +7470,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR SomeIpXf（SOME/IP转换器）](cp/R23-11/communication/someipxf/index.md)（AUTOSAR_CP_SWS_SOMEIPTransformer）
 {: .glossary-source}
 
+**Request Queue**
+> 请求队列仅对传输请求本身进行排队，不保存数据。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
 **Require Port**
 > 需要数据或需要服务器服务的特定"端口"（**Port**）。
 >
@@ -7785,7 +7809,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **RX**
 > 接收（**Reception**）。
 >
-> 来源：[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）
+> 来源：[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
 {: .glossary-source}
 
 **Rx Time Tuple**
@@ -7801,6 +7825,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 {: .glossary-source}
 
 ## S
+
+**SCL**
+> 串行时钟（**Serial Clock**）。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
+**SDA**
+> 串行数据（**Serial Data**）。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
 
 **SEDP**
 > 简单端点发现协议（**Simple Endpoints Discovery Protocol**），**DDS** 动态发现过程中用于交换端点（**DataWriter**/**DataReader**）信息的协议。
@@ -8171,7 +8207,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Sequence**
 > 序列：若干个待传输的连续作业，但可以使用优先级机制在作业之间重新调度；序列传输是否可被中断取决于静态配置。
 >
-> 来源：[AUTOSAR SPI Handler/Driver（SPI 处理器/驱动程序）](cp/R23-11/communication/spi_handler_driver/index.md)（SWS_SPIHandlerDriver）
+> 来源：[AUTOSAR SPI Handler/Driver（SPI 处理器/驱动程序）](cp/R23-11/communication/spi_handler_driver/index.md)（SWS_SPIHandlerDriver）、[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
 {: .glossary-source}
 
 **Sequence Counter**
@@ -9084,6 +9120,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## T
 
+**Target**
+> 由控制器设备寻址的设备；旧称“**Slave**”。
+>
+> 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
 **TA**
 > 目标地址（**Target Address**，**ECU** 的诊断地址）。
 >
@@ -9665,7 +9707,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **TX**
 > 发送（**Transmission**）。
 >
-> 来源：[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）
+> 来源：[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）、[AUTOSAR CanSM（CAN状态管理器）](cp/R23-11/communication/cansm/index.md)（AUTOSAR_CP_SWS_CANStateManager）、[AUTOSAR LinSM（LIN 状态管理器）](cp/R23-11/communication/linsm/index.md)（AUTOSAR_CP_SWS_LINStateManager）、[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
 {: .glossary-source}
 
 **TX_DL**
