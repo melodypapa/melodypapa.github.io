@@ -5794,6 +5794,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Application Interfaces User Guide（应用接口用户指南）](cp/R23-11/application_interfaces/user_guide/index.md)（AUTOSAR_CP_EXP_AIUserGuide）
 {: .glossary-source}
 
+**Msf**
+> 内存标准函数（**Memory Standard Functions**）；AUTOSAR 内存标准函数库模块，提供内存复制、移动与填充等运行时优化函数。
+>
+> 来源：[Specification of MSFLibrary（内存标准函数库规范）](cp/R25-11/libraries/msf_library/index.md)（AUTOSAR_CP_SWS_MSFLibrary）
+{: .glossary-source}
+
 **MSBF**
 > Most Significant Byte First —— 最高有效字节在前。
 >
