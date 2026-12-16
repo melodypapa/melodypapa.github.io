@@ -4,7 +4,7 @@ title: "AUTOSAR API 函数清单"
 
 本页汇总站内已翻译 AUTOSAR 文章中定义的**函数**，按字母排序，便于查找；点击标识符直达站内文章中该条目的定义小节，每条另标注所属文档与发布版本。**由脚本自动生成，请勿手工编辑**（`python .agents/skills/autosar-translate/scripts/gen_api_list.py`；源：站内已翻译文章的章节标题）。
 
-共 **23** 个条目。
+共 **30** 个条目。
 
 ## D
 
@@ -66,6 +66,29 @@ title: "AUTOSAR API 函数清单"
 
 **[I2C_SyncTransmit](../communication/i2c_driver/index.md#735-i2c_synctransmit)**
 > 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+## J
+
+**[J1939Fscp_DeInit](../communication/j1939_fscp/index.md#742-j1939fscp_deinit)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+**[J1939Fscp_GetVersionInfo](../communication/j1939_fscp/index.md#743-j1939fscp_getversioninfo)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+**[J1939Fscp_Init](../communication/j1939_fscp/index.md#741-j1939fscp_init)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+**[J1939Fscp_MainFunction](../communication/j1939_fscp/index.md#761-j1939fscp_mainfunction)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+**[J1939Fscp_RxIndication](../communication/j1939_fscp/index.md#751-j1939fscp_rxindication)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+**[J1939Fscp_Transmit](../communication/j1939_fscp/index.md#744-j1939fscp_transmit)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+**[J1939Fscp_TxConfirmation](../communication/j1939_fscp/index.md#752-j1939fscp_txconfirmation)**
+> 函数 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
 
 ## M
 

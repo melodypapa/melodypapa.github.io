@@ -553,7 +553,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **Asynchronous Communication**
 > 异步通信不会阻塞发送方软件实体。发送方软件实体无需等待通信伙伴的响应即可继续其自身的操作。
 >
@@ -872,7 +871,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
-
 
 **Blocklist**
 > 在模式匹配的情况下阻止网络数据包的 Firewall Rule 的集合。
@@ -1220,6 +1218,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > CAN硬件单元可以由一个或多个相同类型的CAN控制器和一个或多个CAN RAM区域组成。CAN硬件单元可以是片上设备，也可以是外部设备。CAN硬件单元由一个CAN驱动程序表示。
 >
 > 来源：[AUTOSAR CAN Driver（CAN驱动程序）](cp/R23-11/communication/can_driver/index.md)（AUTOSAR_CP_SWS_CANDriver）
+{: .glossary-source}
+
+**CAN ID**
+> 符合 ISO 11898 的 CAN 标识符，为 11 位或 29 位；J1939 使用的 29 位标识符由 Priority、EDP、DP、PDUF、PDUS/DA 和 SA 组成。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **CAN L-PDU**
@@ -1896,7 +1900,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **CPU**
 > 中央处理器（**Central Processing Unit**）
 >
@@ -2095,7 +2098,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **Data integrity**
 > 数据完整性（**Data integrity**）——数据自被授权源创建、传输或存储之时起未曾以未经授权方式更改的特性。
 >
@@ -2293,7 +2295,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **DEM**
 > 诊断事件管理器（**Diagnostic Event Manager**）。、[Requirements on Diagnostics（诊断需求）](foundation/R23-11/diagnostics/rs_diagnostics/index.md)（AUTOSAR_FO_RS_Diagnostics）
 >
@@ -2453,7 +2454,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **Displacement**
 > 用需要存储的更重要的事件内存条目替换最不重要的条目。
@@ -2718,7 +2718,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **EA**
 > EEPROM 抽象（**EEPROM Abstraction**）。
 >
@@ -2866,7 +2865,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **EDP**
 > 扩展数据页（**Extended Data Page**），18 位 **PGN** 的第二位（**MSB** 之后）。
 >
-> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **EDP**
@@ -2970,7 +2969,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **EPB**
 > 电子驻车制动（**Electronic Parking Brake**）
@@ -4562,7 +4560,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **IND**
 > 反向邻居发现（**Inverse Neighbor Discovery**）。
 >
@@ -4616,7 +4613,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
-
 
 **instance of an I-PDU**
 > 具有一种特定布局和内容的IpduM I-PDU。
@@ -4931,6 +4927,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[AUTOSAR Diagnostic Event Manager（诊断事件管理器）](cp/R23-11/diagnostics/diagnostic_event_manager/index.md)（SWS_DiagnosticEventManager）
 {: .glossary-source}
 
+**J1939Fscp**
+> SAE J1939 功能安全通信协议模块；按照 SAE J1939-76 处理安全数据组（SDG）中的 SHM 与 SDM，并监督发送和接收的 SRVT。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
+{: .glossary-source}
+
 **Jitter**
 > 最长延迟和最短延迟之间的差异（例如，最坏情况执行时间 - 最佳情况执行时间）。
 >
@@ -5090,7 +5092,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）、[Explanation of QoS Policies in the Scope of SOME/IP（SOME/IP 范围内的 QoS 策略说明）](foundation/R25-11/communication_management/exp_qos_policies_in_the_scope_of_someip/index.md)（AUTOSAR_FO_EXP_QoSPoliciesInTheScopeOfSOMEIP）
 {: .glossary-source}
 
-
 **LB**
 > 近光功能（德语「Abblendlicht」）（**Low Beam**）
 >
@@ -5125,7 +5126,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **Life Cycle**
 > 模型元素在其生存期内的发展/演化阶段历程。
@@ -5287,7 +5287,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **Lower Layer Modules（Lo）**
 > 位于 L-SDU Router 之下的模块。该层包括以太网通信接口模块。
 >
@@ -5437,7 +5436,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **Master**
 > 主。分布式 BSW 模块中协调卫星请求、并可过滤或监控进入的卫星请求的部分。
 >
@@ -5466,7 +5464,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **MCAL**
 > 微机抽象层（**Microcomputer Abstraction Layer**）
@@ -5640,7 +5637,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **MISO**
 > Master Input Slave Output（主入从出）。
@@ -6198,7 +6194,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Log and Trace Protocol Specification（日志与跟踪协议规范）](foundation/R23-11/protocols/prs_log_and_trace_protocol/index.md)（PRS_LogAndTraceProtocol）
 {: .glossary-source}
 
-
 **nop**
 > 无操作（**No Operation**）。
 >
@@ -6571,6 +6566,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 
 ## P
 
+**Parameter Group**
+> 参数组；SAE J1939 应用层的消息，每个参数组包含若干参数（信号）并由 PGN 唯一标识。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
+{: .glossary-source}
+
 **pending request**
 > 待处理请求是已排队的传输请求。
 >
@@ -6729,19 +6730,19 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **PDU1**
 > J1939 PDU 类型 1（**J1939 PDU Type 1**），这种 PG 可以发送到特定的目标地址
 >
-> 来源：[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+> 来源：[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **PDU2**
 > J1939 PDU 类型 2（**J1939 PDU Type 2**），这种 PG 只能以广播方式发送
 >
-> 来源：[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+> 来源：[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **PDUF**
 > **PDU** 格式（**PDU Format**），18 位 **PGN** 的中间字节。
 >
-> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **PduInfoType**
@@ -6759,7 +6760,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **PDUS**
 > **PDU** 特定（**PDU Specific**），18 位 **PGN** 的低位字节。
 >
-> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **PDU传输能力被禁用**（**PDU transmission ability is disabled**）
@@ -6790,7 +6791,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **periodic transmission rate**
 > 周期数据标识符传输的两次调用之间的时间间隔；快速、中速和慢速周期传输分别配置速率，且配置值始终是 **Dcm** 主任务时间的整数倍。
@@ -6831,7 +6831,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **PGN**
 > 参数组编号（**Parameter Group Number**）（18 位，包含 **EDP**、**DP**、**PDUF**、**PDUS**）。
 >
-> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）
+> 来源：[AUTOSAR J1939Nm（SAE J1939 网络管理）](cp/R23-11/communication/j1939nm/index.md)（AUTOSAR_CP_SWS_SAEJ1939NetworkManagement）、[AUTOSAR J1939Rm（SAE J1939 请求管理器）](cp/R23-11/communication/j1939rm/index.md)（AUTOSAR_CP_SWS_SAEJ1939RequestManager）、[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **PH**
@@ -7463,7 +7463,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **Request**
 > 客户端发给服务器、调用某个方法的消息。
 >
@@ -7832,10 +7831,28 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
 {: .glossary-source}
 
+**SCT**
+> 安全周期时间（**Safety Cycle Time**）；按照 SAE J1939-76，同一 SDG 的两个实例之间经过的时间。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
+{: .glossary-source}
+
 **SDA**
 > 串行数据（**Serial Data**）。
 >
 > 来源：[Specification of I2C Driver（I2C 驱动程序规范）](cp/R25-11/communication/i2c_driver/index.md)（AUTOSAR_CP_SWS_I2CDriver）
+{: .glossary-source}
+
+**SDG**
+> 安全数据组（**Safety Data Group**）；SAE J1939-76 中由其后跟随 SDM 的 SHM 组成。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
+{: .glossary-source}
+
+**SDM**
+> 安全数据消息（**Safety Data Message**）；SDG 中承载受保护 PGN 数据的部分，最多 8 字节。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **SEDP**
@@ -8607,7 +8624,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **SP**
 > 传感器池（**Sensor Pool**）
 >
@@ -8683,7 +8699,7 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **SPN**
 > 可疑参数编号（**Suspect Parameter Number**），**SAE J1939** 参数的唯一标识符。
 >
-> 来源：[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[AUTOSAR Diagnostic Event Manager（诊断事件管理器）](cp/R23-11/diagnostics/diagnostic_event_manager/index.md)（SWS_DiagnosticEventManager）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）
+> 来源：[AUTOSAR J1939Tp（SAE J1939 传输层）](cp/R23-11/communication/j1939tp/index.md)（AUTOSAR_CP_SWS_SAEJ1939TransportLayer）、[AUTOSAR Diagnostic Event Manager（诊断事件管理器）](cp/R23-11/diagnostics/diagnostic_event_manager/index.md)（SWS_DiagnosticEventManager）、[AUTOSAR SAE J1939 Diagnostic Communication Manager（SAE J1939 诊断通信管理器）](cp/R23-11/diagnostics/j1939dcm/index.md)（SWS_SAEJ1939DiagnosticCommunicationManager）、[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **Sporadic frame**
@@ -8750,6 +8766,12 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > Software Requirements Specification —— 软件需求规范。
 >
 > 来源：[AUTOSAR XCP（通用测量与校准协议）](cp/R23-11/communication/xcp/index.md)（SWS_XCP）、[AUTOSAR LinIf (LIN Interface)](cp/R23-11/communication/lin_interface/index.md)（AUTOSAR_CP_SWS_LINInterface）
+{: .glossary-source}
+
+**SRVT**
+> 安全相关验证时间（**Safety-Relevant Validation Time**）；按照 SAE J1939-76，SDG 的 SHM 与 SDM 之间允许经过的时间。
+>
+> 来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](cp/R25-11/communication/j1939_fscp/index.md)（AUTOSAR_CP_SWS_SAEJ1939FunctionalSafetyCommProtocol）
 {: .glossary-source}
 
 **SSCI**
@@ -8853,7 +8875,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
 
-
 **STmin**
 > 发送方在两次CF传输之间需等待的最短时间（见ISO 15765-2 [1]）
 >
@@ -8889,7 +8910,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
-
 
 **Substitution Software Cluster**
 > 出于缺陷修复目的可以覆盖其他软件集群所提供资源的唯一软件集群（**Substitution Software Cluster**）。
@@ -9015,7 +9035,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **Synchronization Points**
 > 用于同步在同一 LET 区间内执行的不同任务的 EE 的执行。同步点（**Synchronization Point**）实现属于不同 EEC 的 EE 的执行顺序。
@@ -9196,7 +9215,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
 
-
 **Technical Signal**
 > 技术信号（**Technical Signal**）是与 AUTOSAR 系统耦合的外部事件的物理值。技术信号以 SI 单位表示（例如压力以 Pa 表示）。
 >
@@ -9221,13 +9239,11 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
 
-
 **tFR**
 > 故障反应时间间隔（**Fault reaction time interval**）。故障检测与对故障作出反应（切换到安全状态或启动紧急运行）之间的时间。
 >
 > 来源：[E2E Protocol Specification（端到端协议规范）](foundation/R23-11/protocols/prs_e2e_protocol/index.md)（PRS_E2EProtocol）
 {: .glossary-source}
-
 
 **Tick**
 > 定义定时器分辨率，即定时器一次递增的持续时间。
@@ -9383,7 +9399,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Timing Extensions（时序扩展）](cp/R23-11/methodology_templates/tps_timing_extensions/index.md)（AUTOSAR_CP_TPS_TimingExtensions）
 {: .glossary-source}
-
 
 **Timing Measurement**
 > 时序测量（**Timing Measurement**）指捕获时序信息：通过插桩（例如经由 Pre-/PostTaskHooks 或其他钩子或调出）或通过专用的硬件支持（例如硬件性能计数器）；不停止执行。
@@ -10052,7 +10067,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 来源：[Log and Trace Protocol Specification（日志与跟踪协议规范）](foundation/R23-11/protocols/prs_log_and_trace_protocol/index.md)（PRS_LogAndTraceProtocol）
 {: .glossary-source}
 
-
 **Verification**
 > 通过检查和提供客观证据，确认规定的要求已得到满足。
 >
@@ -10428,7 +10442,6 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 >
 > 来源：[Data Distribution Service Transformer（数据分发服务转换器）](cp/R25-11/communication/data_distribution_service_transformer/index.md)（AUTOSAR_CP_SWS_DataDistributionServiceTransformer）
 {: .glossary-source}
-
 
 **即时网关（on-the-fly gatewaying）**
 > 网关的能力。两个TP 模块之间的路由，其中在接收到所有数据之前（达到指定阈值时）开始转发数据。如果在两个接口之间传输大量数据，则希望能够在从源网络接收所有数据之前在目标网络上开始传输。这样可以节省内存和时间。

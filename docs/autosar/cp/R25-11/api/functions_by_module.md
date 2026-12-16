@@ -27,6 +27,20 @@ title: "AUTOSAR API 函数清单（按模块）"
 |---|---|
 | [**DdsXf_GetVersionInfo**](../communication/data_distribution_service_transformer/index.md#7311-ddsxf_getversioninfo) | — |
 
+## SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）（7）
+
+来源：[SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol
+
+| 函数 | 简述 |
+|---|---|
+| [**J1939Fscp_DeInit**](../communication/j1939_fscp/index.md#742-j1939fscp_deinit) | — |
+| [**J1939Fscp_GetVersionInfo**](../communication/j1939_fscp/index.md#743-j1939fscp_getversioninfo) | — |
+| [**J1939Fscp_Init**](../communication/j1939_fscp/index.md#741-j1939fscp_init) | — |
+| [**J1939Fscp_MainFunction**](../communication/j1939_fscp/index.md#761-j1939fscp_mainfunction) | — |
+| [**J1939Fscp_RxIndication**](../communication/j1939_fscp/index.md#751-j1939fscp_rxindication) | — |
+| [**J1939Fscp_Transmit**](../communication/j1939_fscp/index.md#744-j1939fscp_transmit) | — |
+| [**J1939Fscp_TxConfirmation**](../communication/j1939_fscp/index.md#752-j1939fscp_txconfirmation) | — |
+
 ## Specification of I2C Driver（I2C 驱动程序规范）（10）
 
 来源：[Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver
