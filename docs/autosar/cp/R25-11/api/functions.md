@@ -4,7 +4,7 @@ title: "AUTOSAR API 函数清单"
 
 本页汇总站内已翻译 AUTOSAR 文章中定义的**函数**，按字母排序，便于查找；点击标识符直达站内文章中该条目的定义小节，每条另标注所属文档与发布版本。**由脚本自动生成，请勿手工编辑**（`python .agents/skills/autosar-translate/scripts/gen_api_list.py`；源：站内已翻译文章的章节标题）。
 
-共 **13** 个条目。
+共 **23** 个条目。
 
 ## D
 
@@ -34,6 +34,38 @@ title: "AUTOSAR API 函数清单"
 
 **[DdsXf_GetVersionInfo](../communication/data_distribution_service_transformer/index.md#7311-ddsxf_getversioninfo)**
 > 函数 · [Data Distribution Service Transformer（数据分发服务转换器）](../communication/data_distribution_service_transformer/index.md) · SWS_DataDistributionServiceTransformer · R25-11
+
+## I
+
+**[I2C_AsyncTransmit](../communication/i2c_driver/index.md#734-i2c_asynctransmit)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_DeInit](../communication/i2c_driver/index.md#732-i2c_deinit)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_GetChannelStatus](../communication/i2c_driver/index.md#738-i2c_getchannelstatus)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_GetSequenceResult](../communication/i2c_driver/index.md#737-i2c_getsequenceresult)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_GetVersionInfo](../communication/i2c_driver/index.md#736-i2c_getversioninfo)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_Init](../communication/i2c_driver/index.md#731-i2c_init)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_MainFunction](../communication/i2c_driver/index.md#751-i2c_mainfunction)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_SeqEndNotification](../communication/i2c_driver/index.md#7631-i2c_seqendnotification)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_SetupEB](../communication/i2c_driver/index.md#733-i2c_setupeb)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
+
+**[I2C_SyncTransmit](../communication/i2c_driver/index.md#735-i2c_synctransmit)**
+> 函数 · [Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver · R25-11
 
 ## M
 

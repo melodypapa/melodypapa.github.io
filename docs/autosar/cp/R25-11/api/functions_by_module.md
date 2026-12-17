@@ -27,6 +27,23 @@ title: "AUTOSAR API 函数清单（按模块）"
 |---|---|
 | [**DdsXf_GetVersionInfo**](../communication/data_distribution_service_transformer/index.md#7311-ddsxf_getversioninfo) | — |
 
+## Specification of I2C Driver（I2C 驱动程序规范）（10）
+
+来源：[Specification of I2C Driver（I2C 驱动程序规范）](../communication/i2c_driver/index.md) · SWS_I2CDriver
+
+| 函数 | 简述 |
+|---|---|
+| [**I2C_AsyncTransmit**](../communication/i2c_driver/index.md#734-i2c_asynctransmit) | 根据提供给 I2C_SetupEB() 服务的参数执行异步数据传输。 |
+| [**I2C_DeInit**](../communication/i2c_driver/index.md#732-i2c_deinit) | 反初始化 I2C 驱动程序。 |
+| [**I2C_GetChannelStatus**](../communication/i2c_driver/index.md#738-i2c_getchannelstatus) | 返回指定 I2C 硬件外设的状态。 |
+| [**I2C_GetSequenceResult**](../communication/i2c_driver/index.md#737-i2c_getsequenceresult) | 返回给定 SequenceId 的当前状态。 |
+| [**I2C_GetVersionInfo**](../communication/i2c_driver/index.md#736-i2c_getversioninfo) | 返回本模块的版本信息。 |
+| [**I2C_Init**](../communication/i2c_driver/index.md#731-i2c_init) | 初始化 I2C 驱动程序。 |
+| [**I2C_MainFunction**](../communication/i2c_driver/index.md#751-i2c_mainfunction) | 使目标通道可用于处理请求（寻址）。 |
+| [**I2C_SeqEndNotification**](../communication/i2c_driver/index.md#7631-i2c_seqendnotification) | 用户为每个序列提供的回调例程，用于通知调用方序列已完成。 |
+| [**I2C_SetupEB**](../communication/i2c_driver/index.md#733-i2c_setupeb) | 为指定的 EB I2C 驱动程序作业设置缓冲区和数据长度。 |
+| [**I2C_SyncTransmit**](../communication/i2c_driver/index.md#735-i2c_synctransmit) | 根据提供给 I2C_SetupEB() 服务的参数，以阻塞机制发送或接收数据。 |
+
 ## Specification of MSFLibrary（内存标准函数库规范）（4）
 
 来源：[Specification of MSFLibrary（内存标准函数库规范）](../libraries/msf_library/index.md) · SWS_MSFLibrary
