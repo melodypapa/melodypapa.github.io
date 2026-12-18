@@ -4,7 +4,7 @@ title: "AUTOSAR API 函数清单"
 
 本页汇总站内已翻译 AUTOSAR 文章中定义的**函数**，按字母排序，便于查找；点击标识符直达站内文章中该条目的定义小节，每条另标注所属文档与发布版本。**由脚本自动生成，请勿手工编辑**（`python .agents/skills/autosar-translate/scripts/gen_api_list.py`；源：站内已翻译文章的章节标题）。
 
-共 **30** 个条目。
+共 **40** 个条目。
 
 ## D
 
@@ -103,3 +103,35 @@ title: "AUTOSAR API 函数清单"
 
 **[Msf_MemMove](../libraries/msf_library/index.md#7331-msf_memmove)**
 > 函数 · [Specification of MSFLibrary（内存标准函数库规范）](../libraries/msf_library/index.md) · SWS_MSFLibrary · R25-11
+
+## V
+
+**[VdpCmR_AddAsyncError](../communication/vdp_cm_remote/index.md#7332-vdpcmr_addasyncerror)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_AddSample](../communication/vdp_cm_remote/index.md#7331-vdpcmr_addsample)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_CopyRxData](../communication/vdp_cm_remote/index.md#7412-vdpcmr_copyrxdata)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_CopyTxData](../communication/vdp_cm_remote/index.md#7414-vdpcmr_copytxdata)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_GetVersionInfo](../communication/vdp_cm_remote/index.md#732-vdpcmr_getversioninfo)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_Init](../communication/vdp_cm_remote/index.md#731-vdpcmr_init)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_MainFunction](../communication/vdp_cm_remote/index.md#751-vdpcmr_mainfunction)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_StartOfReception](../communication/vdp_cm_remote/index.md#7411-vdpcmr_startofreception)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_TpRxIndication](../communication/vdp_cm_remote/index.md#7413-vdpcmr_tprxindication)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_TpTxConfirmation](../communication/vdp_cm_remote/index.md#7415-vdpcmr_tptxconfirmation)**
+> 函数 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11

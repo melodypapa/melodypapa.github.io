@@ -906,6 +906,7 @@ nav:
           - "SOME/IP Xf": autosar/cp/R25-11/communication/someip_transformer/index.md
           - "RS-Transformer": autosar/cp/R25-11/communication/rs_transformer/index.md
           - "RS-I2CDriver": autosar/cp/R25-11/communication/rs_i2c_driver/index.md
+          - "VDP-CM Remote": autosar/cp/R25-11/communication/vdp_cm_remote/index.md
         - 系统服务:
           - autosar/cp/R25-11/system_services/index.md
           - "RS-HwTestManager": autosar/cp/R25-11/system_services/rs_hw_test_manager/index.md
