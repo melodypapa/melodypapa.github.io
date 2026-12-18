@@ -68,3 +68,20 @@ title: "AUTOSAR API 函数清单（按模块）"
 | [**Msf_MemCopy**](../libraries/msf_library/index.md#7311-msf_memcopy) | 将 NrOfBytes 个字节的值从源 Src 所指向的位置直接复制到目标 Dest 所指向的内存块。 |
 | [**Msf_MemCopyAligned_u32**](../libraries/msf_library/index.md#7321-msf_memcopyaligned_u32) | 将源指针 Src 所指位置起的 NrOfElements 个 32 位字的值直接复制到目标指针 Dest 所指的内存块。 |
 | [**Msf_MemMove**](../libraries/msf_library/index.md#7331-msf_memmove) | 将 NrOfBytes 个字节的值从源指针 Src 所指向的位置直接复制到目标 Dest 所指向的内存块。 |
+
+## VDP-CM Remote（VDP 通信模块远程端）（10）
+
+来源：[VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote
+
+| 函数 | 简述 |
+|---|---|
+| [**VdpCmR_AddAsyncError**](../communication/vdp_cm_remote/index.md#7332-vdpcmr_addasyncerror) | DCA Remote 使用该函数将异步错误添加到数据消息缓冲区。 |
+| [**VdpCmR_AddSample**](../communication/vdp_cm_remote/index.md#7331-vdpcmr_addsample) | DCA Remote 使用该函数将给定数据点的样本添加到数据消息缓冲区。 |
+| [**VdpCmR_CopyRxData**](../communication/vdp_cm_remote/index.md#7412-vdpcmr_copyrxdata) | 调用该函数向高层提供 I-PDU 段（N-PDU）的已接收数据。 |
+| [**VdpCmR_CopyTxData**](../communication/vdp_cm_remote/index.md#7414-vdpcmr_copytxdata) | 调用该函数以获取 I-PDU 段（N-PDU）的发送数据。 |
+| [**VdpCmR_GetVersionInfo**](../communication/vdp_cm_remote/index.md#732-vdpcmr_getversioninfo) | 返回本模块的版本信息。 |
+| [**VdpCmR_Init**](../communication/vdp_cm_remote/index.md#731-vdpcmr_init) | 初始化组件内部表并建立内部缓冲区。 |
+| [**VdpCmR_MainFunction**](../communication/vdp_cm_remote/index.md#751-vdpcmr_mainfunction) | 该周期主函数处理传入请求、传出响应和数据消息。 |
+| [**VdpCmR_StartOfReception**](../communication/vdp_cm_remote/index.md#7411-vdpcmr_startofreception) | 该函数调用指示分段 PDU 的接收开始。 |
+| [**VdpCmR_TpRxIndication**](../communication/vdp_cm_remote/index.md#7413-vdpcmr_tprxindication) | 通过 TP API 接收到 I-PDU 后调用，result 指示传输是否成功。 |
+| [**VdpCmR_TpTxConfirmation**](../communication/vdp_cm_remote/index.md#7415-vdpcmr_tptxconfirmation) | 在 I-PDU 通过其网络发送之后调用该函数，result 指示传输是否成功。 |

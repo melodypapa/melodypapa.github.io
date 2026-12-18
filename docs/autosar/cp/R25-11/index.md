@@ -21,6 +21,7 @@ title: "R25-11"
 * [AUTOSAR SomeIpXf（SOME/IP转换器）](communication/someip_transformer/index.md)
 * [Requirements on Transformer（转换器需求）](communication/rs_transformer/index.md)
 * [Requirements on I2C Driver（I2C 驱动程序需求）](communication/rs_i2c_driver/index.md)
+* [VDP-CM Remote（VDP 通信模块远程端）](communication/vdp_cm_remote/index.md)
 * [Requirements on Hardware Test Manager on start up and shutdown（硬件测试管理启动和关闭需求）](system_services/rs_hw_test_manager/index.md)
 * [Requirements on DIO Driver（DIO 驱动程序需求）](io/rs_dio_driver/index.md)
 * [Requirements on ICU Driver（ICU 驱动程序需求）](io/rs_icu_driver/index.md)

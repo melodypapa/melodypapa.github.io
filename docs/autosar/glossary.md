@@ -2125,13 +2125,13 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 **Data point**
 > 数据点指车辆内部具有明确定义语义、可被采集的数据资源（例如车速）。
 >
-> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）、[VDP-CM Remote（VDP 通信模块远程端）](cp/R25-11/communication/vdp_cm_remote/index.md)（AUTOSAR_CP_SWS_VDPCMRemote）
 {: .glossary-source}
 
 **Data point sample**
 > 数据点样本指在特定时刻获取的数据点的值（例如 12 点时的车速）。
 >
-> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）
+> 来源：[Requirements on Vehicle Data Protocol（车辆数据协议需求）](foundation/R25-11/protocols/rs_vdp/index.md)（AUTOSAR_FO_RS_VDP）、[VDP-CM Remote（VDP 通信模块远程端）](cp/R25-11/communication/vdp_cm_remote/index.md)（AUTOSAR_CP_SWS_VDPCMRemote）
 {: .glossary-source}
 
 **data semantic**
@@ -2155,6 +2155,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 为应用提供设置给定 **Topic** 下要发布的数据值的功能。
 >
 > 来源：[DDS Service Discovery Protocol Specification（DDS 服务发现协议规范）](foundation/R25-11/protocols/prs_dds_service_discovery_protocol/index.md)（AUTOSAR_FO_PRS_DDSServiceDiscoveryProtocol）、[DDS Service Communication Protocol Specification（DDS 服务通信协议规范）](foundation/R25-11/protocols/prs_dds_communication_protocol/index.md)（AUTOSAR_FO_PRS_DDSCommunicationProtocol）
+{: .glossary-source}
+
+**DCA**
+> 数据类适配器（**Data Class Adapter**）。
+>
+> 来源：[VDP-CM Remote（VDP 通信模块远程端）](cp/R25-11/communication/vdp_cm_remote/index.md)（AUTOSAR_CP_SWS_VDPCMRemote）
+{: .glossary-source}
+
+**DCA Remote**
+> 数据类适配器远程端（**Data Class Adapter Remote**）。直接连接到 CM Remote 并可直接访问另一侧数据点的数据类适配器远程端，可通过集成商代码、**AUTOSAR** 复杂设备驱动程序或特定 **SWC** 实现。
+>
+> 来源：[VDP-CM Remote（VDP 通信模块远程端）](cp/R25-11/communication/vdp_cm_remote/index.md)（AUTOSAR_CP_SWS_VDPCMRemote）
 {: .glossary-source}
 
 **DCC**
@@ -10035,6 +10047,18 @@ title: "AUTOSAR 术语表（缩略语与缩写）"
 > 车辆数据提供者（**Vehicle Data provider**）。
 >
 > 来源：[AUTOSAR Chinese V2X Message（中国V2X消息）](cp/R23-11/communication/chinesev2x_msg/index.md)（AUTOSAR_CP_SWS_ChineseV2XMessage）、[AUTOSAR Chinese V2X Security（中国V2X安全）](cp/R23-11/communication/chinesev2x_sec/index.md)（AUTOSAR_CP_SWS_ChineseV2XSecurity）、[AUTOSAR V2X Data Manager（V2X数据管理器）](cp/R23-11/communication/v2x_datamgr/index.md)（AUTOSAR_CP_SWS_V2XDataManager）、[AUTOSAR V2X Facilities（V2X设施层）](cp/R23-11/communication/v2x_facilities/index.md)（AUTOSAR_CP_SWS_V2XFacilities）
+{: .glossary-source}
+
+**VDP Slot ID**
+> 在数据采集任务生命周期内动态关联到抽象数据点的 ID，该动态关联通过添加动态配置命令建立。
+>
+> 来源：[VDP-CM Remote（VDP 通信模块远程端）](cp/R25-11/communication/vdp_cm_remote/index.md)（AUTOSAR_CP_SWS_VDPCMRemote）
+{: .glossary-source}
+
+**VdpCmR**
+> **VDP-CM Remote** 模块的技术名称。
+>
+> 来源：[VDP-CM Remote（VDP 通信模块远程端）](cp/R25-11/communication/vdp_cm_remote/index.md)（AUTOSAR_CP_SWS_VDPCMRemote）
 {: .glossary-source}
 
 **Vehicle State Manager**

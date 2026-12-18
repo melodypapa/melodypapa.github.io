@@ -4,7 +4,7 @@ title: "AUTOSAR API 类型清单"
 
 本页汇总站内已翻译 AUTOSAR 文章中定义的**类型**，按字母排序，便于查找；点击标识符直达站内文章中该条目的定义小节，每条另标注所属文档与发布版本。**由脚本自动生成，请勿手工编辑**（`python .agents/skills/autosar-translate/scripts/gen_api_list.py`；源：站内已翻译文章的章节标题）。
 
-共 **11** 个条目。
+共 **16** 个条目。
 
 ## D
 
@@ -44,3 +44,20 @@ title: "AUTOSAR API 类型清单"
 
 **[J1939Fscp_ConfigType](../communication/j1939_fscp/index.md#731-j1939fscp_configtype)**
 > 类型 · [SAE J1939 Functional Safety Communication Protocol（SAE J1939 功能安全通信协议）](../communication/j1939_fscp/index.md) · SWS_SAEJ1939FunctionalSafetyCommProtocol · R25-11
+
+## V
+
+**[VdpCmR_ConfigType](../communication/vdp_cm_remote/index.md#722-vdpcmr_configtype)**
+> 类型 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_Dca_DpActiveStateEnumType](../communication/vdp_cm_remote/index.md#7231-vdpcmr_dca_dpactivestateenumtype)**
+> 类型 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_Dca_SamplingModeEnumType](../communication/vdp_cm_remote/index.md#7232-vdpcmr_dca_samplingmodeenumtype)**
+> 类型 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_Dca_VdpSlotIdDpDCfgPairType](../communication/vdp_cm_remote/index.md#7233-vdpcmr_dca_vdpslotiddpdcfgpairtype)**
+> 类型 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
+
+**[VdpCmR_ReturnType](../communication/vdp_cm_remote/index.md#721-vdpcmr_returntype)**
+> 类型 · [VDP-CM Remote（VDP 通信模块远程端）](../communication/vdp_cm_remote/index.md) · SWS_VDPCMRemote · R25-11
