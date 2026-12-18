@@ -186,6 +186,7 @@ title: "CP AUTOSAR"
 * [Methodology（方法论）](methodology_templates/tr_methodology/index.md)
 * [Diagnostic Extract Template（诊断提取模板）](methodology_templates/tps_diagnostic_extract_template/index.md)
 * [Software Component Template（软件组件模板）](methodology_templates/tps_software_component_template/index.md)
+* [System Template（系统模板）](methodology_templates/tps_system_template/index.md)
 
 ### 模式管理
 

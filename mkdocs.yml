@@ -834,6 +834,7 @@ nav:
           - "Methodology": autosar/cp/R23-11/methodology_templates/tr_methodology/index.md
           - "Diagnostic Extract Template": autosar/cp/R23-11/methodology_templates/tps_diagnostic_extract_template/index.md
           - "Software Component Template": autosar/cp/R23-11/methodology_templates/tps_software_component_template/index.md
+          - "System Template": autosar/cp/R23-11/methodology_templates/tps_system_template/index.md
         - 模式管理:
           - autosar/cp/R23-11/mode_management/index.md
           - "BswM": autosar/cp/R23-11/mode_management/basic_software_mode_manager/index.md

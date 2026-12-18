@@ -22,6 +22,7 @@ title: "方法论与模板（Methodology and Templates）"
 * [Methodology（方法论）](tr_methodology/index.md)
 * [Diagnostic Extract Template（诊断提取模板）](tps_diagnostic_extract_template/index.md)
 * [Software Component Template（软件组件模板）](tps_software_component_template/index.md)
+* [System Template（系统模板）](tps_system_template/index.md)
 
 ## 相关内容
 
