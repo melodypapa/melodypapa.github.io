@@ -420,7 +420,7 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 5 — User confirmation gate (2026-12-17: user confirmed — "好的，执行吧"；偏差 ①–⑨ 按现稿接受)
   - [x] Step 6 — TODO.md row + commit/PR (2026-12-17: commit 75e3c137 on feature/r25-11-j1939-fscp; issue #449, PR #450 (Closes #449))
 
-- [ ] cp_sws_vdp_cm_remote (AUTOSAR_CP_SWS_VDPCMRemote · Communication · R25-11 markdown · ❌ new article · 🔧 Type A)
+- [x] cp_sws_vdp_cm_remote (AUTOSAR_CP_SWS_VDPCMRemote · Communication · R25-11 markdown · ❌ new article · 🔧 Type A)
   - Note: VDP-CM Remote（VDP 通信模块远程端）; source `Classic_Platform/Releases/R25-11/Communication/AUTOSAR_CP_SWS_VDPCMRemote.md` — 2693 lines, 105 requirement cards; target `cp/R25-11/communication/vdp_cm_remote/`; branch `feature/r25-11-vdp-cm-remote` from `origin/master` (728d25ed after PR #450)
   - Note: Step 1（2026-12-18）— coverage map: pre-chapter Known Limitations("There are no limitations.") → `## 已知限制`（无。）; ch.1→§1; ch.2 Acronyms and Abbreviations + 2.1 Definition of terms → `## 2. 定义和缩略语`（`### 2.1. 缩略语` 5 行、`### 2.2. 定义` 4 行，preserve source order per SecOC precedent）; ch.3 9 refs + 3.2→§3; ch.4→§4; ch.5 5.1–5.4 PduR/StbM/NvM/Det→§5; ch.6 Requirements Tracing dropped; ch.7 functional spec (5 subsections, 7.1–7.8 including DCA/add/remove/activation/trigger, sample/async error submission, transmission, NvM persistency, error classification/security events) → §6 with 105 cards' prose translated and IDs dropped; ch.8 API → §7 (8.1 imported types; 8.2 5 types ReturnType/ConfigType/Dca_DpActiveStateEnumType/Dca_SamplingModeEnumType/Dca_VdpSlotIdDpDCfgPairType; 8.3 4 functions Init/GetVersionInfo/AddSample/AddAsyncError; 8.4 5 PduR callbacks StartOfReception/CopyRxData/TpRxIndication/CopyTxData/TpTxConfirmation (source 8.4.1.5 misplaced under 8.5); 8.5 MainFunction; 8.6 mandatory/optional/5 configurable <DcaRemote>_ interfaces; 8.7 service interfaces); ch.9→§8 two content figures; ch.10→§9 (25 ECUC defs: 8 containers + parameters/references; 10.3 published information); source appendix A Mentioned Class Tables → `## 10. 引用的元类` (precedent data_distribution; giant generated tables); source appendix B Not applicable requirements (`None.`) dropped; source appendix C change history → `## B. AUTOSAR 可追溯项变更历史` (R25 tables).
   - Note: content figures: 6 (Fig 9.1, 9.2 sequence; Fig 10.1–10.4 config overview); 89 image refs total, 65 identical header decoration + 6 repeated decoration + tiny 2 icons + 3 requirement-tracing table images (dropped) + 6 content + 1 small decoration; dedupe by content digest and pad margins
@@ -432,5 +432,5 @@ Queue rows (created per document as the batch proceeds; resume = first `[ ]` row
   - [x] Step 2 — In-place translation/completion
   - [x] Step 3 — Phase A mechanical checks
   - [x] Step 4 — Phase B coverage map + fidelity
-  - [ ] Step 5 — User confirmation gate
-  - [ ] Step 6 — TODO.md row + commit/PR
+  - [x] Step 5 — User confirmation gate (2026-12-18: user confirmed — "commit it and continue next articles")
+  - [x] Step 6 — TODO.md row + commit/PR (2026-12-18: commit dc36b0fd on feature/r25-11-vdp-cm-remote; issue #451, PR #452 (Closes #451))
